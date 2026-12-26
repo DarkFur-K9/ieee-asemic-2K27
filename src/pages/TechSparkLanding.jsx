@@ -46,6 +46,7 @@ import judgingCriteriaImg from '../assets/revanta/judging_criteria.jpg';
 const heroPartnerLogos = [
   { src: jecLogo, alt: 'Jeppiaar Engineering College' },
   { src: ieeeLogo, alt: 'IEEE' },
+  { src: csLogo, alt: 'IEEE Computer Society' },
   { src: aimlLogo, alt: 'Department of AI & ML' },
   { src: sacLogo, alt: 'IEEE SAC' },
   { src: ieeeSbJecLogo, alt: 'IEEE SB JEC' },
@@ -602,10 +603,6 @@ export default function TechSparkLanding({ event }) {
               <div className="px-4 py-2 rounded-xl bg-white/15 border border-cyan-300/60 text-center">
                 <span className="block text-[9px] font-bold uppercase tracking-widest text-cyan-200">Winner</span>
                 <span className="text-lg font-bold text-white">₹1,500</span>
-              </div>
-              <div className="px-4 py-2 rounded-xl bg-white/10 border border-white/25 text-center">
-                <span className="block text-[9px] font-bold uppercase tracking-widest text-blue-200">Runner-up</span>
-                <span className="text-lg font-bold text-white">₹1,000</span>
               </div>
             </div>
           </div>
