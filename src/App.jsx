@@ -20,7 +20,11 @@ function ScrollToTop() {
 
 function AppLayout() {
   const { pathname } = useLocation();
-  const isStandalone = pathname === '/events/business' || pathname === '/events/aeronex';
+  const isStandalone =
+    pathname === '/events/business' ||
+    pathname === '/events/aeronex' ||
+    pathname === '/events/itophos' ||
+    pathname === '/events/revanta';
   const isHome = pathname === '/';
 
   return (

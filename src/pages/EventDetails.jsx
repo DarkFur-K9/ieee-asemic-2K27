@@ -10,6 +10,7 @@ import { coordinatorsData } from '../data/coordinators';
 import RevantaLanding from './RevantaLanding';
 import BusinessLanding from './BusinessLanding';
 import AeronexLanding from './AeronexLanding';
+import ItophosLanding from './ItophosLanding';
 import eventDateImg from '../assets/revanta/event_date_and_time.jpg';
 import registrationFeeImg from '../assets/revanta/registration_fee.jpg';
 import prizeImg from '../assets/revanta/prize.jpg';
@@ -37,6 +38,10 @@ export default function EventDetails() {
 
   if (event?.id === 'aeronex') {
     return <AeronexLanding event={event} />;
+  }
+
+  if (event?.id === 'itophos') {
+    return <ItophosLanding event={event} />;
   }
 
   if (!event) {

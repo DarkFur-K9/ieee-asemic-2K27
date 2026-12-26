@@ -1,8 +1,10 @@
 import revantaLogo from '../assets/events/revanta.png';
 import businessLogo from '../assets/events/business.png';
 import aeronexLogo from '../assets/events/aeronex.png';
+import itophosLogo from '../assets/events/itophos.png';
 import msRahulPhoto from '../assets/aeronex/ms_rahul.png';
 import dharshiniPhoto from '../assets/aeronex/dharshini.png';
+import vethikaPhoto from '../assets/itophos/vethika.png';
 import mbaDeptLogo from '../assets/business/mba_logo.png';
 import parthasarathyPhoto from '../assets/business/parthasarathy.png';
 import indraPhoto from '../assets/business/indra_k.png';
@@ -262,6 +264,76 @@ export const eventsData = [
       ]
     },
     googleFormUrl: "https://forms.gle/s46Ny5H9WeofRfxA6",
+    isPlaceholder: false
+  },
+  {
+    id: "itophos",
+    name: "ITOPHOS",
+    tagline: "The Convergence of Light and Technology",
+    logo: itophosLogo,
+    leadSocietyId: "photonics",
+    leadSocietyName: "IEEE Photonics Society",
+    departmentId: "it",
+    departmentName: "Department of Information Technology",
+    type: "Technical Event",
+    participationType: "Team of 2–4 Members",
+    fee: "Rs. 100 (IEEE) | Rs. 150 (Non-IEEE) | Free (School)",
+    date: "20 January 2027 — 09:30 AM to 02:30 PM (IST)",
+    venue: "Chamber 3 & IT Lab (Offline)",
+    deadline: "18 January 2027",
+    maxTeams: null,
+    eligibility: "UG/PG College Students (LIGHT TO TECH) & Open to School Students (LYTE BYTE)",
+    prizes: "Winner: Rs. 1,000 (LIGHT TO TECH) | Certificates (LYTE BYTE)",
+    shortDescription: "ITOPHOS brings together Photonics and Information Technology through two parallel offline tracks: LIGHT TO TECH (college innovation challenge) and LYTE BYTE (school coding & photonics challenge).",
+    detailedDescription: "ITOPHOS — The Convergence of Light and Technology, organized by IEEE Photonics Society in collaboration with the Department of Information Technology, hosts two parallel tracks: LIGHT TO TECH (for UG/PG students to build working digital solutions for Photonics challenges) and LYTE BYTE (a three-round Python, optics, and case-study challenge for Class 11 & 12 school students).",
+    objectives: [
+      "Develop coding, analytical thinking, and problem-solving skills.",
+      "Introduce students to fundamental Photonics and optical concepts.",
+      "Encourage IT-based solutions to real-world Photonics challenges.",
+      "Promote creativity, teamwork, and technical presentation skills."
+    ],
+    rounds: [
+      {
+        roundNumber: 1,
+        title: "LIGHT TO TECH — College Track (UG & PG)",
+        duration: "10:30 AM – 02:00 PM",
+        description: "Team-based innovation challenge: Problem Allocation, Solution Development, 7-min PPT Presentation, 5-min Offline Digital Demo, and 2-min Q&A."
+      },
+      {
+        roundNumber: 2,
+        title: "LYTE BYTE — School Track",
+        duration: "10:30 AM – 02:00 PM",
+        description: "Three compulsory non-elimination rounds: Round 1 Codecracker (coding challenge), Round 2 Photon Detective (matching cards), and Round 3 Photon Case Files (case study)."
+      }
+    ],
+    agenda: [
+      { time: "09:30 AM – 10:00 AM", session: "Inauguration and welcome address" },
+      { time: "10:00 AM – 10:15 AM", session: "Felicitation of the Guest of Honour" },
+      { time: "10:15 AM – 10:30 AM", session: "Refreshment break" },
+      { time: "10:30 AM – 12:45 PM", session: "Parallel sessions – both technical events (LIGHT TO TECH & LYTE BYTE)" },
+      { time: "12:45 PM – 01:30 PM", session: "Lunch break" },
+      { time: "01:30 PM – 02:00 PM", session: "Resumption and continuation of technical events" },
+      { time: "02:00 PM – 02:30 PM", session: "Valedictory, results, prize distribution and vote of thanks" }
+    ],
+    rules: [
+      "LIGHT TO TECH: Solution must address the assigned Photonics problem primarily using IT/digital implementation (hardware optional).",
+      "LIGHT TO TECH: A functional offline digital prototype, simulation, or software demo is mandatory (no internet available).",
+      "LIGHT TO TECH: 7 min presentation + 5 min demonstration + 2 min Q&A. Disclose permitted AI-tool usage.",
+      "LYTE BYTE: Open to Class 11 & 12 students. All three rounds are compulsory with no elimination; internet & external help prohibited.",
+      "The judges' and organisers' decisions are final."
+    ],
+    evaluationCriteria: [
+      "Relevance to assigned Photonics problem",
+      "Innovation & creativity",
+      "Technical implementation & offline working demo",
+      "Presentation & Q&A clarity"
+    ],
+    customContacts: {
+      studentLeads: [
+        { name: "Vethika T", role: "Student Event Lead", phone: "8778482827", email: "vethikaa07@gmail.com", photo: vethikaPhoto }
+      ]
+    },
+    googleFormUrl: "https://forms.gle/yp2WMDnmCzNYqcei9",
     isPlaceholder: false
   },
   {
