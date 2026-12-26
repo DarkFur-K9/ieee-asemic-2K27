@@ -594,7 +594,7 @@ export default function TechSparkLanding({ event }) {
                   Cash Prizes
                 </span>
                 <h2 className="text-xl font-bold text-white" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>
-                  Top Performing Teams
+                  Winning Team
                 </h2>
               </div>
             </div>
@@ -602,7 +602,7 @@ export default function TechSparkLanding({ event }) {
             <div className="flex items-center gap-3 shrink-0">
               <div className="px-4 py-2 rounded-xl bg-white/15 border border-cyan-300/60 text-center">
                 <span className="block text-[9px] font-bold uppercase tracking-widest text-cyan-200">Winner</span>
-                <span className="text-lg font-bold text-white">₹1,500</span>
+                <span className="text-lg font-bold text-white">₹1,000</span>
               </div>
             </div>
           </div>

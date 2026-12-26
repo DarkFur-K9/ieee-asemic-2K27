@@ -356,7 +356,7 @@ export const eventsData = [
     deadline: "TBA",
     maxTeams: null,
     eligibility: "Engineering students",
-    prizes: "Winner: Rs. 1,500 | Runner-up: Rs. 1,000",
+    prizes: "Winner: Rs. 1,000",
     shortDescription: "A hands-on AI/ML competition where teams clean a messy dataset, debug a pre-built machine learning model, and build an AI-powered chatbot in three timed rounds.",
     detailedDescription: "TechSpark is a hands-on innovation and technical competition organized by the IEEE Computer Society / IEEE Student Branch, Jeppiaar Engineering College, with the Department of Artificial Intelligence and Machine Learning. Teams of 2–3 engineering students work through three rounds: cleaning and preprocessing an improper dataset, debugging a pre-built ML model, and integrating both to build an AI-powered chatbot.",
     objectives: [
