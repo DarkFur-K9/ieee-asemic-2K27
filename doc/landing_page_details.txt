@@ -1,0 +1,74 @@
+# LANDING PAGE DETAILS
+# Fill in all details for the main landing page below.
+
+================================================================
+1. COLLEGE INFORMATION
+================================================================
+College Name: Jeppiaar Engineering College
+Official Website: https://jeppiaarcollege.org/
+Official College Phone Number: (044) 2450 2818. Toll Free: 1800 425 2220
+College Address: Old Mamallapuram Road, Rajiv Gandhi Salai, Semmenchery, Chennai, Tamil Nadu - 600119.
+Google Maps Location URL: https://maps.app.goo.gl/1bqS39N25usn6wKr7
+
+================================================================
+2. SYMPOSIUM INFORMATION
+================================================================
+Official Symposium Name:
+Symposium Tagline:
+Symposium Date: Jan 21 2027
+Starting Time: 8:00 AM
+Ending Time: 2:00 PM
+Venue:
+
+# Symposium Theme
+Official Theme:
+Theme Description:
+Theme Objectives:
+
+================================================================
+3. IEEE INFORMATION
+================================================================
+IEEE Student Branch Name:
+IEEE Student Branch Code:
+IEEE Student Branch Description:
+IEEE Student Branch Instagram URL:
+IEEE Student Branch LinkedIn URL:
+
+================================================================
+4. SPONSORS
+================================================================
+## Sponsor 1
+Sponsor Name:
+Sponsor Category:
+Official Website URL:
+Short Description:
+
+## Sponsor 2
+Sponsor Name:
+Sponsor Category:
+Official Website URL:
+Short Description:
+
+## Sponsor 3
+Sponsor Name:
+Sponsor Category:
+Official Website URL:
+Short Description:
+
+================================================================
+5. GUEST OF HONOR
+================================================================
+Full Name:
+Designation:
+Organization / Company:
+Professional Biography (Short):
+Role in the Symposium:
+LinkedIn Profile URL:
+
+================================================================
+6. CONTACT INFORMATION
+================================================================
+Symposium Email:
+Faculty Coordinator(s) (Name, Dept, Phone, Email):
+Student Coordinator(s) (Name, Dept, Phone, Email):
+Social Media Links:

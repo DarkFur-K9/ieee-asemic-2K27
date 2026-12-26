@@ -1,0 +1,739 @@
+# MASTER PROBLEM STATEMENT
+# IEEE COLLEGE TECHNICAL SYMPOSIUM WEBSITE
+
+## PROJECT OBJECTIVE
+
+Build a premium, professional, responsive website for an IEEE college-level technical symposium.
+
+The website must have the visual quality of an international technology conference website rather than a conventional college symposium or department event website.
+
+The project will be developed in TWO ATTEMPTS.
+
+ATTEMPT 1: Build the complete frontend preview using available assets and clearly identified placeholder content.
+
+ATTEMPT 2: After the college and IEEE societies provide the confirmed information, inspect the project documentation folders, identify the correct information and media files, and update the existing website by replacing all relevant placeholders.
+
+The website must be designed with future content replacement in mind.
+
+IMPORTANT:
+- Do not invent official symposium information.
+- Do not assume event details are confirmed.
+- Do not create fake guest identities or photographs.
+- Do not use random internet images as official college, IEEE, society, guest or sponsor assets.
+- Keep placeholder information clearly distinguishable.
+- Preserve the existing website design during Attempt 2 unless a specific correction is necessary.
+
+---
+
+# PART 1 — TECHNICAL REQUIREMENTS
+
+## 1. Technology Stack
+
+Use:
+
+- React.js
+- Vite
+- Tailwind CSS
+- Lucide React
+- React Router for individual event pages
+- Framer Motion or suitable CSS animations
+
+Use reusable React components.
+
+Keep the application organized, maintainable and responsive.
+
+The website must run locally and be deployable to Vercel.
+
+Do not implement Supabase, backend services, authentication or database integration.
+
+This project is strictly a frontend website preview.
+
+## 2. Project Architecture
+
+Create a clean project structure.
+
+Suggested structure:
+
+src/
+    components/
+        Navbar.jsx
+        Hero.jsx
+        About.jsx
+        Highlights.jsx
+        Sponsors.jsx
+        Societies.jsx
+        Events.jsx
+        EventCard.jsx
+        EventModal.jsx
+        SymposiumFlow.jsx
+        Contact.jsx
+        Footer.jsx
+
+    pages/
+        Home.jsx
+        EventDetails.jsx
+
+    data/
+        symposium.js
+        societies.js
+        departments.js
+        events.js
+        sponsors.js
+        coordinators.js
+
+    assets/
+        college/
+        ieee/
+        societies/
+        departments/
+        events/
+        sponsors/
+        guests/
+        campus/
+
+    styles/
+        global.css
+
+    App.jsx
+    main.jsx
+
+public/
+
+Keep all editable content in centralized data files.
+
+Do not hardcode event descriptions, fees, dates, venues, guest information or registration URLs inside individual components.
+
+Use unique IDs for all events and societies.
+
+Every image should have a meaningful filename and appropriate alt text.
+
+---
+
+# PART 2 — VISUAL DESIGN REQUIREMENTS
+
+## 3. Overall Design
+
+Design identity:
+
+INTERNATIONAL TECHNOLOGY CONFERENCE
+
+Color palette:
+- Dark Navy: Primary.
+- White: Main content background.
+- IEEE Blue: Accent.
+- Light Grey: Supporting backgrounds.
+- Neutral dark shades: Body text.
+
+Typography:
+- Playfair Display: Large editorial headings.
+- Inter: Body content, navigation, buttons and details.
+
+Visual characteristics:
+- Cinematic hero.
+- Premium spacing.
+- Strong typography hierarchy.
+- Subtle gradients.
+- Ambient lighting.
+- Clean white content sections.
+- Elegant cards.
+- Consistent image treatment.
+- Smooth transitions.
+
+Avoid:
+- Excessive neon.
+- Overcrowded content.
+- Generic college-fest templates.
+- Excessive decorative icons.
+- Inconsistent card styles.
+- Unnecessary animations.
+
+---
+
+# PART 3 — HOMEPAGE REQUIREMENTS
+
+## 4. Navigation Bar
+
+Create a sticky dark navy navigation bar.
+
+Navigation:
+
+Home | About | Sponsors | Societies | Events | Contact
+
+Requirements:
+- College logo.
+- IEEE Student Branch logo.
+- White navigation text.
+- IEEE blue hover indicators.
+- Smooth scrolling.
+- Mobile hamburger navigation.
+- Slide-in mobile menu.
+
+Do not add a separate Registration button in the navbar.
+
+Registration belongs to individual events.
+
+## 5. Hero Section
+
+Create a full-screen cinematic hero.
+
+Background:
+- Dark navy.
+- Abstract 3D geometric shapes.
+- Technology-inspired visual elements.
+- Subtle gradients.
+- Ambient lighting.
+- Elegant motion.
+
+Display:
+- College logo.
+- IEEE Student Branch logo.
+- IEEE Madras Section logo, only if verified and approved.
+- Symposium name.
+- Tagline.
+- Event date.
+- Main venue.
+- Countdown timer.
+- Explore Events button.
+
+Use placeholders for all unconfirmed information.
+
+Countdown must use a configurable date.
+
+Never represent a placeholder date as an officially confirmed event date.
+
+## 6. About Section
+
+Include:
+- Short symposium introduction.
+- Vision.
+- Purpose.
+- Technical learning focus.
+- Innovation and collaboration objectives.
+
+Use a premium editorial layout.
+
+Use placeholder content until the official description is received.
+
+## 7. Symposium Highlights
+
+Display statistic cards for:
+- Number of IEEE societies.
+- Number of technical events.
+- Number of collaborating departments.
+- Expected participants.
+
+All values must be configurable.
+
+Mark unconfirmed values as placeholders.
+
+Do not invent statistics.
+
+## 8. Sponsors Section
+
+Place the Sponsors section immediately above the Events section.
+
+Include:
+- Section heading.
+- Sponsor logos.
+- Sponsor names.
+- Sponsor categories only when confirmed.
+
+Animation:
+- Continuous horizontal scrolling.
+- Right-to-left movement.
+- Seamless looping.
+- Consistent logo dimensions.
+- No logo distortion.
+- Smooth animation.
+- Responsive behavior.
+
+Use clearly marked sample logos only when actual logos are unavailable.
+
+## 9. Society and Department Collaboration Section
+
+Heading:
+
+OUR COLLABORATIVE NETWORK
+
+The purpose is to show the collaboration between IEEE societies and academic departments.
+
+Each collaboration card should display:
+- IEEE society logo.
+- Society name.
+- Short description.
+- Collaborating department names.
+- Department logos, if provided.
+
+Do not assume that every society has an independent standalone event.
+
+Use placeholder mappings until the actual collaboration details are received.
+
+Keep this information editable through societies.js and departments.js.
+
+## 10. All Technical Events Section
+
+Heading:
+
+EXPLORE OUR EVENTS
+
+Display all technical events together in one responsive grid.
+
+Do not create separate society-wise event grids.
+
+Do not add non-technical event categories.
+
+Each event card must contain:
+- Original event logo.
+- Event name.
+- Technical event label.
+- Short description.
+- Lead IEEE society.
+- Collaborating department.
+- Registration fee.
+- Event date.
+- Venue.
+- Participation type.
+- View Event Details button.
+
+Responsive layout:
+- Desktop: 3–4 cards depending on screen width.
+- Laptop: 2–3 cards.
+- Tablet: 2 cards.
+- Mobile: 1 card.
+
+Use responsive CSS Grid.
+
+Cards must adapt naturally to screen dimensions.
+
+## 11. Event Preview Modal
+
+When a visitor clicks View Event Details, open a modal.
+
+Show:
+- Event logo.
+- Event name.
+- Description.
+- Lead society.
+- Collaborating department.
+- Registration fee.
+- Event date.
+- Venue.
+- View Full Details button.
+- Register button, when the corresponding form URL is available.
+
+The modal must have smooth opening and closing transitions.
+
+## 12. Individual Event Pages
+
+Every event must have its own URL.
+
+For example:
+
+/events/event-one
+/events/event-two
+
+Each page should contain:
+- Event banner or logo.
+- Event name.
+- Detailed description.
+- Event objectives.
+- Rules and regulations.
+- Participation guidelines.
+- Number of rounds.
+- Round descriptions.
+- Event duration.
+- Evaluation criteria.
+- Event date and venue.
+- Registration fee.
+- Faculty coordinator information.
+- Student coordinator information.
+- Guest information, if applicable.
+- Guest photograph, if applicable.
+- Google Forms registration button.
+
+Each event must have its own independent Google Forms URL.
+
+The registration button must open that event's Google Form in a new browser tab.
+
+Do not reuse the same form URL for multiple events.
+
+For the preview, use clearly marked placeholder URLs or disable registration when no URL exists.
+
+## 13. Symposium Flow Section
+
+Do not create a detailed schedule or timetable.
+
+Display a simple four-stage symposium flow:
+
+1. Common Inauguration.
+2. Technical Events at Different Venues.
+3. Conclusion of Events.
+4. Common Prize Distribution.
+
+Use a premium visual timeline or four-step layout.
+
+Do not invent timings or venue details.
+
+## 14. Contact Section
+
+Include:
+- College contact information.
+- Symposium email.
+- Phone numbers.
+- Faculty coordinators.
+- Student coordinators.
+- College address.
+- Social media links.
+- Google Maps link, if provided.
+
+Use placeholders until confirmed.
+
+## 15. Footer
+
+Create a premium dark navy footer.
+
+Include:
+- College logo.
+- IEEE Student Branch logo.
+- IEEE Madras Section logo, if verified.
+- Symposium name.
+- Short description.
+- Quick navigation.
+- Contact details.
+- Social media links.
+- Copyright information.
+
+---
+
+# PART 4 — MEDIA AND ASSET REQUIREMENTS
+
+## 16. Existing Documentation Folder
+
+There is already a local folder named:
+
+doc/
+
+It contains separate folders for IEEE societies and their respective event details, including original PNG event logos.
+
+This directory is important.
+
+During Attempt 1:
+- Inspect the existing doc folder.
+- Identify available society folders.
+- Identify event folders.
+- Locate existing PNG logos.
+- Reuse the original event logos.
+- Preserve original files.
+- Do not modify or delete supplied assets.
+- Do not assume that all information inside the folders is finalized.
+
+Use existing local assets wherever appropriate.
+
+If an image is unavailable, use a neutral placeholder rather than inventing an official logo.
+
+## 17. Required Media Categories
+
+Prepare the website to support:
+
+College:
+- College logo.
+- Campus photographs.
+- Building photographs.
+- Auditorium photographs.
+
+IEEE:
+- IEEE Student Branch logo.
+- IEEE Madras Section logo, if approved.
+
+Societies:
+- Official society logos.
+- Society photographs, if supplied.
+
+Departments:
+- Department logos, if supplied.
+
+Events:
+- Original event logos.
+- Event posters, if supplied.
+- Event banners, if supplied.
+- Event-related photographs.
+
+Sponsors:
+- Sponsor logos.
+- Sponsor names and categories.
+
+Guests:
+- Guest profile photographs.
+- Guest biographies.
+- Guest professional details.
+
+Coordinators:
+- Faculty photographs, if approved.
+- Student coordinator photographs, if approved.
+
+Use supplied original files.
+
+Do not fabricate official media.
+
+---
+
+# PART 5 — ANIMATION AND RESPONSIVENESS
+
+## 18. Animations
+
+Implement:
+- Smooth scrolling.
+- Scroll-triggered section reveals.
+- Subtle hero parallax.
+- Card hover effects.
+- Button transitions.
+- Modal animations.
+- Sponsor logo marquee.
+- Mobile navigation transitions.
+
+Respect prefers-reduced-motion.
+
+Avoid performance-heavy animation libraries or unnecessary effects.
+
+## 19. Responsive Design
+
+The entire website must work on:
+- Large desktop.
+- Standard desktop.
+- Laptop.
+- Tablet.
+- Mobile.
+
+Requirements:
+- No horizontal overflow.
+- No broken layouts.
+- Responsive typography.
+- Proper image scaling.
+- Mobile-friendly navigation.
+- Touch-friendly buttons.
+- Readable event cards.
+
+Test at multiple screen sizes.
+
+---
+
+# PART 6 — ATTEMPT 1: FRONTEND PREVIEW
+
+## 20. First Attempt Instructions
+
+Build the complete public-facing website using the information and assets currently available.
+
+Do not wait for all official information.
+
+Use placeholders for:
+- Symposium name.
+- Tagline.
+- Date.
+- Countdown target.
+- Venue.
+- Introduction.
+- Statistics.
+- Society descriptions.
+- Department mappings.
+- Event names.
+- Event descriptions.
+- Registration fees.
+- Event timings.
+- Guest details.
+- Coordinator details.
+- Sponsor information.
+- Contact information.
+
+Important placeholder rules:
+
+1. Use professional sample content.
+2. Make placeholder status easy to identify in the source data.
+3. Do not display invented personal identities or photographs.
+4. Avoid misleading visitors with fictional official details.
+5. Keep all placeholders in centralized data files.
+6. Do not scatter placeholder values across JSX components.
+
+Create a complete and polished website preview.
+
+Before finishing:
+- Run the development server.
+- Check all routes.
+- Check all images.
+- Check all buttons.
+- Check modal functionality.
+- Check responsive layouts.
+- Fix console errors.
+- Fix broken assets.
+- Confirm the website can be deployed.
+
+---
+
+# PART 7 — ATTEMPT 2: FINAL CONTENT INTEGRATION
+
+## 21. Second Attempt Instructions
+
+This attempt begins only after the actual symposium information, society details, event details, photographs and logos have been collected.
+
+The project will contain updated local documentation folders and supplied media files.
+
+Before making changes, inspect the entire relevant project directory.
+
+Do not assume that the folder structure or filenames are identical to the initial preview.
+
+### Step 1: Inspect all available files
+
+Inspect:
+- doc/
+- Society-specific folders.
+- Event-specific folders.
+- Image folders.
+- Sponsor folders.
+- College branding folders.
+- IEEE branding folders.
+- Guest information files.
+- Coordinator information files.
+- Any newly supplied PDF, DOCX, TXT, PNG, JPG or SVG files.
+
+Use appropriate methods to read documents and inspect images.
+
+### Step 2: Extract and organize information
+
+Identify:
+- Final symposium name.
+- Official tagline.
+- Confirmed date.
+- Confirmed venues.
+- Official introduction.
+- Society names and descriptions.
+- Department collaborations.
+- Event details.
+- Registration fees.
+- Google Forms URLs.
+- Guest names and photographs.
+- Coordinator details.
+- Sponsor details.
+- Contact information.
+
+### Step 3: Match assets correctly
+
+Match every logo and photograph with its corresponding society, event, sponsor, department or person.
+
+Do not match assets based only on similar filenames if the contents are ambiguous.
+
+Inspect the actual image when necessary.
+
+Do not substitute one event's logo for another.
+
+Do not use a guest photograph belonging to a different person.
+
+Preserve original media files.
+
+### Step 4: Verify information
+
+Before updating the website:
+- Compare extracted information with existing mock data.
+- Identify missing information.
+- Identify conflicting information.
+- Identify unconfirmed information.
+- Identify duplicate assets.
+- Identify broken or unusable images.
+
+Do not resolve conflicting information by guessing.
+
+Keep unresolved fields marked as PENDING.
+
+### Step 5: Update centralized data
+
+Update the appropriate files:
+
+symposium.js
+societies.js
+departments.js
+events.js
+sponsors.js
+coordinators.js
+
+Ensure all website components read their content from these files.
+
+Do not create duplicate hardcoded information.
+
+### Step 6: Replace all placeholders
+
+Replace confirmed placeholders throughout:
+- Hero.
+- Countdown.
+- About section.
+- Statistics.
+- Sponsors.
+- Society collaboration cards.
+- Event cards.
+- Event preview modals.
+- Individual event pages.
+- Contact section.
+- Footer.
+
+Update the corresponding logos, photographs and other media.
+
+Remove obsolete placeholder data.
+
+### Step 7: Validate the final website
+
+Check:
+- Every society logo.
+- Every event logo.
+- Every sponsor logo.
+- Every guest photograph.
+- Every event description.
+- Every registration fee.
+- Every Google Forms URL.
+- Every event page.
+- Every contact detail.
+- Countdown date.
+- Navigation links.
+- Mobile responsiveness.
+- All image paths.
+- All page routes.
+
+Verify that each event's Register button opens the correct Google Form.
+
+Do not alter the overall approved visual identity unnecessarily.
+
+### Step 8: Final report
+
+After completion, provide a concise report containing:
+
+1. Information successfully updated.
+2. Assets successfully matched.
+3. Placeholders replaced.
+4. Information still marked PENDING.
+5. Conflicting information requiring clarification.
+6. Missing logos or photographs.
+7. Broken or unusable files.
+8. Any remaining technical issues.
+
+Do not claim that all content is complete if any required information remains missing.
+
+---
+
+# PART 8 — IMPORTANT DEVELOPMENT RULES
+
+1. Build only the public landing website and individual event pages.
+2. Do not create an admin dashboard.
+3. Do not implement authentication.
+4. Do not implement a backend or database.
+5. Do not invent official information.
+6. Do not overwrite original documentation files.
+7. Do not delete supplied media.
+8. Keep content editable through centralized data files.
+9. Keep the design consistent across all sections.
+10. Preserve the initial design during Attempt 2.
+11. Never silently guess missing information.
+12. Report errors rather than hiding them.
+
+# FINAL EXPECTATION
+
+ATTEMPT 1 must produce a complete, premium, responsive frontend preview that can be shown to the college.
+
+ATTEMPT 2 must transform that same preview into the final information-filled symposium website by inspecting the updated local documentation and media folders, correctly matching all supplied assets and replacing the placeholders.
+
+The final result must look like one professionally designed website throughout both attempts, not two separately developed websites.
