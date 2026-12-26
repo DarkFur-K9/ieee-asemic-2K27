@@ -3,6 +3,7 @@ import Hero from '../components/home/Hero';
 import SponsorsMarquee from '../components/home/SponsorsMarquee';
 import EventsGrid from '../components/home/EventsGrid';
 import Guests from '../components/home/Guests';
+import MainExcom from '../components/home/MainExcom';
 import ContactSection from '../components/home/ContactSection';
 
 export default function Home() {
@@ -25,6 +26,9 @@ export default function Home() {
 
       {/* 4. GUEST OF HONOR: Keynote Speakers & Plenary Assembly */}
       <Guests />
+
+      {/* 4.5 MAIN EXCOM MEMBERS */}
+      <MainExcom />
 
       {/* 5. CONTACT: Secretariat, Convenors & Inquiries */}
       <ContactSection />
