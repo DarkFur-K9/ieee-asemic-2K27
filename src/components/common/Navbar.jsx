@@ -3,6 +3,20 @@ import { Menu, X, Award } from 'lucide-react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { symposiumData } from '../../data/symposium';
 import asemicShortLogo from '../../assets/asemic_short_logo.png';
+import jecLogo from '../../assets/revanta/01_jec_logo.png';
+import ieeeLogo from '../../assets/revanta/02_ieee_logo.png';
+import sacLogo from '../../assets/revanta/05_sac_logo.png';
+import ieeeSbJecLogo from '../../assets/revanta/06_ieee_sb_jec_logo.png';
+import educityLogo from '../../assets/revanta/07_educity_logo.png';
+
+const homeNavbarLogos = [
+  { src: jecLogo, alt: 'Jeppiaar Engineering College' },
+  { src: ieeeLogo, alt: 'IEEE' },
+  { src: asemicShortLogo, alt: 'ASEMIC 2K27' },
+  { src: sacLogo, alt: 'IEEE SAC' },
+  { src: ieeeSbJecLogo, alt: 'IEEE SB JEC' },
+  { src: educityLogo, alt: 'Jeppiaar Educity' }
+];
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
@@ -55,15 +69,30 @@ export default function Navbar() {
           : 'bg-navy-950/95 py-5 border-b border-white/10'
     }`}>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between">
-          
-          {/* Top-left ASEMIC short logo */}
-          <Link to="/" className="flex items-center gap-3 group shrink-0">
-            <img
-              src={asemicShortLogo}
-              alt="ASEMIC 2K27"
-              className="h-9 sm:h-11 w-auto object-contain group-hover:scale-105 transition-transform"
-            />
+        <div className="flex items-center justify-between gap-2 sm:gap-4">
+          {/* Top-left Brand: Full-width 6-logo bar on Home (no white bg), short logo on inner pages */}
+          <Link
+            to="/"
+            className={`flex items-center group ${isHome ? 'flex-1 min-w-0' : 'shrink-0'}`}
+          >
+            {isHome ? (
+              <div className="w-full flex flex-nowrap items-center justify-between gap-2 sm:gap-4 lg:gap-6">
+                {homeNavbarLogos.map((logo) => (
+                  <img
+                    key={logo.alt}
+                    src={logo.src}
+                    alt={logo.alt}
+                    className="h-7 sm:h-9 lg:h-10 w-auto min-w-0 max-w-[15%] object-contain"
+                  />
+                ))}
+              </div>
+            ) : (
+              <img
+                src={asemicShortLogo}
+                alt="ASEMIC 2K27"
+                className="h-9 sm:h-11 w-auto object-contain group-hover:scale-105 transition-transform"
+              />
+            )}
           </Link>
 
           {/* Desktop Navigation: Exactly 5 items */}

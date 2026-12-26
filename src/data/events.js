@@ -5,6 +5,9 @@ import itophosLogo from '../assets/events/itophos.png';
 import msRahulPhoto from '../assets/aeronex/ms_rahul.png';
 import dharshiniPhoto from '../assets/aeronex/dharshini.png';
 import vethikaPhoto from '../assets/itophos/vethika.png';
+import techsparkLogo from '../assets/events/techspark.png';
+import rindhyaPhoto from '../assets/techspark/rindhya.png';
+import sayuriPhoto from '../assets/techspark/sayuri.png';
 import mbaDeptLogo from '../assets/business/mba_logo.png';
 import parthasarathyPhoto from '../assets/business/parthasarathy.png';
 import indraPhoto from '../assets/business/indra_k.png';
@@ -334,6 +337,83 @@ export const eventsData = [
       ]
     },
     googleFormUrl: "https://forms.gle/yp2WMDnmCzNYqcei9",
+    isPlaceholder: false
+  },
+  {
+    id: "techspark",
+    name: "TechSpark",
+    tagline: "Decode. Develop. Dominate.",
+    logo: techsparkLogo,
+    leadSocietyId: "cs",
+    leadSocietyName: "IEEE Computer Society",
+    departmentId: "aiml",
+    departmentName: "Department of Artificial Intelligence and Machine Learning",
+    type: "Technical Event",
+    participationType: "Team of 2–3 Members",
+    fee: "Rs. 100 (IEEE) | Rs. 150 (Non-IEEE)",
+    date: "20 January 2027 — 09:30 AM to 02:00 PM (IST)",
+    venue: "EDC Lab (Offline)",
+    deadline: "TBA",
+    maxTeams: null,
+    eligibility: "Engineering students",
+    prizes: "Winner: Rs. 1,500 | Runner-up: Rs. 1,000",
+    shortDescription: "A hands-on AI/ML competition where teams clean a messy dataset, debug a pre-built machine learning model, and build an AI-powered chatbot in three timed rounds.",
+    detailedDescription: "TechSpark is a hands-on innovation and technical competition organized by the IEEE Computer Society / IEEE Student Branch, Jeppiaar Engineering College, with the Department of Artificial Intelligence and Machine Learning. Teams of 2–3 engineering students work through three rounds: cleaning and preprocessing an improper dataset, debugging a pre-built ML model, and integrating both to build an AI-powered chatbot.",
+    objectives: [
+      "Clean and preprocess an improper real-world dataset by fixing errors and inconsistencies.",
+      "Debug and optimize a pre-built machine learning model using the cleaned data.",
+      "Integrate both to build and demonstrate a functional AI-powered chatbot."
+    ],
+    rounds: [
+      {
+        roundNumber: 1,
+        title: "Dataset Cleaning and Preprocessing",
+        duration: "09:45 AM – 10:15 AM",
+        description: "Clean and preprocess the provided improper dataset by correcting errors and inconsistencies."
+      },
+      {
+        roundNumber: 2,
+        title: "Model Debugging & Refinement",
+        duration: "10:30 AM – 11:15 AM",
+        description: "Debug the given pre-built ML model and integrate the cleaned dataset."
+      },
+      {
+        roundNumber: 3,
+        title: "AI-Powered Chatbot Implementation",
+        duration: "11:15 AM – 12:45 PM",
+        description: "Develop and demonstrate a functional AI-powered chatbot using the corrected model and dataset."
+      }
+    ],
+    agenda: [
+      { time: "09:30 AM – 09:45 AM", session: "Inauguration, Guest of Honor & Event Description" },
+      { time: "09:45 AM – 10:15 AM", session: "Round 1 – Dataset Cleaning and Preprocessing" },
+      { time: "10:15 AM – 10:30 AM", session: "Refreshment Break" },
+      { time: "10:30 AM – 11:15 AM", session: "Round 2 – Model Debugging & Refinement" },
+      { time: "11:15 AM – 12:45 PM", session: "Round 3 – AI-Powered Chatbot Implementation" },
+      { time: "12:45 PM – 01:30 PM", session: "Lunch Break" },
+      { time: "01:30 PM – 02:00 PM", session: "Expert Insights, Certificate and Prizes Distribution" }
+    ],
+    rules: [
+      "Participants must bring their own laptop.",
+      "Complete all three rounds within the allotted time.",
+      "Clean and preprocess the provided dataset by correcting errors and inconsistencies.",
+      "Debug the given ML model and integrate the cleaned dataset.",
+      "Develop a functional AI chatbot using the corrected model and dataset.",
+      "Use only permitted resources and submit all outputs before the deadline."
+    ],
+    evaluationCriteria: [
+      "Dataset Cleaning & Preprocessing Accuracy (25%)",
+      "ML Model Debugging & Optimization (30%)",
+      "AI Chatbot Functionality & Integration (30%)",
+      "Response Accuracy & Reliability (15%)"
+    ],
+    customContacts: {
+      studentLeads: [
+        { name: "Rindhya Sree S", role: "Student Event Lead", phone: "8939725377", email: "rindhyasree1201@gmail.com", photo: rindhyaPhoto },
+        { name: "Sayuri K", role: "Student Event Co-Lead", phone: "6379338021", email: "sayurikarthikeyan@gmail.com", photo: sayuriPhoto }
+      ]
+    },
+    googleFormUrl: "https://forms.gle/xfaDNTxh7pugGJt37",
     isPlaceholder: false
   },
   {
