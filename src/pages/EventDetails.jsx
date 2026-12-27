@@ -12,6 +12,7 @@ import BusinessLanding from './BusinessLanding';
 import AeronexLanding from './AeronexLanding';
 import ItophosLanding from './ItophosLanding';
 import TechSparkLanding from './TechSparkLanding';
+import BidsAndBitsLanding from './BidsAndBitsLanding';
 import eventDateImg from '../assets/revanta/event_date_and_time.jpg';
 import registrationFeeImg from '../assets/revanta/registration_fee.jpg';
 import prizeImg from '../assets/revanta/prize.jpg';
@@ -47,6 +48,10 @@ export default function EventDetails() {
 
   if (event?.id === 'techspark') {
     return <TechSparkLanding event={event} />;
+  }
+
+  if (event?.id === 'bids-and-bits') {
+    return <BidsAndBitsLanding event={event} />;
   }
 
   if (!event) {

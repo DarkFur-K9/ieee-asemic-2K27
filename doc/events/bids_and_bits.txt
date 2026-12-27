@@ -1,0 +1,67 @@
+1. SOCIETY & COLLABORATING DEPARTMENT
+Lead IEEE Society Name: IEEE Signal Processing Society (IEEE SPS)
+IEEE Student Branch / Chapter Code: 64691 (IEEE Student Branch, Jeppiaar Engineering College)
+Collaborating Academic Department(s): Department of Electronics and Communication Engineering (ECE)
+Society Logo Attached (PNG): [X] Yes  [ ] No  (Filename: SPS Department Logo)
+Department Logo Attached (PNG): [X] Yes  [ ] No  (Filename: ECE Department Logo)
+2. EVENT BASIC INFORMATION
+Official Event Name: BIDS AND BITS
+Event Tagline (Short): Bid It | Build It | Pitch It
+Event Date: 20 January 2027
+Event Start & End Time (IST): 9:00 AM – 2:30 PM
+Event Mode: [X] Offline  [ ] Online  [ ] Hybrid
+Exact Venue / Lab / Hall Name: VLSI Lab and ECE Seminar Hall, Jeppiaar Engineering College (Autonomous)
+3. REGISTRATION, ELIGIBILITY & PRIZES
+Registration Fee: Rs. 150 per team
+Participation Type: [ ] Individual  [X] Team (Min: 2  Max: 5)
+Maximum Team Limit (if any): 5 members per team
+Eligibility Criteria (UG/PG/Departments): Engineering students from all departments (mainly ECE and EEE)
+Registration Deadline: 18 January 2027
+Unique Google Form Registration URL: https://forms.gle/1gNFs9XWZNz4MAiY7
+Cash Prizes: Winner team: Rs. 1,000 cash prize. Medals for the winner and runner-up teams.
+4. EVENT OVERVIEW & KEY POINTS
+Short Description (2-3 lines for Event Card): BIDS AND BITS is a hands-on electronics challenge in four rounds. Teams solve a signal-themed escape room, bid for components in an auction, build a working circuit while decoding hidden signals, and pitch their prototype to the jury.
+Detailed Description (for Event Page): BIDS AND BITS, organised by the IEEE Signal Processing Society (IEEE SPS) in collaboration with the Department of ECE as part of the IEEE Technical Symposium 2027, is a one-day build-a-thon in electronics that tests technical knowledge, strategy and innovation. In Round 1 (Signal Escape) teams solve escape-room themed quiz questions and puzzles on signals, communication systems and basic electronics. In Round 2 (The Component Auction) each team receives a development board and bids for electronic components within a fixed budget, and mystery components provided by the organizers must be used in the final circuit. In Round 3 (Build & Decode) teams build a circuit and can unlock one additional component by completing signal-decoding tasks. In Round 4 (Pitch Your Innovation) teams present their prototype to the jury, explaining the concept, working principle and real-world applications.
+Key Points:
+1. Four rounds in one day: Signal Escape, The Component Auction, Build & Decode, and Pitch Your Innovation.
+2. Bid for components within a fixed budget, build a working circuit, and use the mystery components provided by the organizers.
+3. Extra components can be unlocked only by successfully completing signal-decoding tasks.
+4. Open to engineering students in teams of 2 to 5; Rs. 150 registration fee per team; Rs. 1,000 cash prize for the winner and medals for the winner and runner-up teams.
+5. EVENT AGENDA / SCHEDULE & ROUNDS
+9:00 – 9:30 AM: Registration and reporting
+9:30 – 9:45 AM: Photo session
+9:45 – 10:15 AM: Round 1 – Signal Escape (escape room)
+10:15 – 10:30 AM: Break
+10:30 – 11:00 AM: Round 2 – The Component Auction
+11:00 AM – 12:45 PM: Round 3 – Build & Decode (circuit building and signal hack)
+12:45 – 1:30 PM: Lunch break
+1:30 – 2:30 PM: Round 4 – Pitch Your Innovation (team pitches to the jury) and winners announced
+6. RULES & REGULATIONS
+1. Participation is open to engineering students; each team must register through the registration form and pay Rs. 150.
+2. Participants must work in teams throughout the event.
+3. Each team must use any development board provided by the organizers.
+4. Teams must manage their auction budget carefully. No additional budget will be provided.
+5. Mystery components provided by the organizers must be incorporated into the final circuit.
+6. Additional one component can only be obtained by successfully completing the signal-decoding tasks.
+7. Participants must complete each round within the specified time limit.
+8. Teams are permitted to use only the components purchased during the auction for circuit construction.
+9. All circuits and prototypes must follow the safety guidelines provided by the organizers.
+10. The jury's decision will be final.
+7. JUDGING CRITERIA
+Round 4 (Pitch Your Innovation): Functionality of the circuit 30% | Technical understanding 25% | Creativity and innovation 25% | Presentation skills 20%
+Final result: Based on the jury's evaluation of each team's prototype and pitch.
+8. JURY MEMBERS (IF CONFIRMED)
+Jury 1 - Name, Designation, Dept, Institution, Expertise, Years of Exp: Yet to be confirmed
+Jury 2 - Name, Designation, Dept, Institution, Expertise, Years of Exp: ______________________
+Jury 3 - Name, Designation, Dept, Institution, Expertise, Years of Exp: ______________________
+9. EVENT LEADERSHIP & COORDINATORS
+Faculty Coordinator: Name: Mrs. V. Nanammal | Dept: ECE | Phone: +91 97102 66917 | Email: _____________________
+Student Event Lead: Name: Shiva Sankar J | Phone: 9940619739 | Email: shivasankar1012@gmail.com
+Student Event Co-Lead: Name: Keerthana G | Phone: 7339493747 | Email: _____________________
+10. REQUIRED MEDIA & ASSETS CHECKLIST
+[X] Event Logo (PNG/JPEG, high resolution)
+[X] Event Poster (PNG/JPEG)
+[X] Society Logo & Department Logo (PNG)
+[X] Student Event Lead & Co-Lead Photographs (PNG/JPEG)
+[X] Jury Member Photographs (if confirmed)
+[ ] Department / Lab Photographs (for Collaboration Partner slideshow)

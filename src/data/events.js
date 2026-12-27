@@ -668,54 +668,74 @@ export const eventsData = [
     isPlaceholder: true
   },
   {
-    id: "dsp-visionary",
-    name: "SignalCraft: Audio & Biosignal Perceptual Filtering",
-    tagline: "Real-Time Digital Signal Processing, Wavelet Transforms & Neural Filtering",
+    id: "bids-and-bits",
+    name: "BIDS AND BITS",
+    tagline: "Bid It. Build It. Pitch It.",
     leadSocietyId: "sps",
     leadSocietyName: "IEEE Signal Processing Society",
     departmentId: "ece",
     departmentName: "Electronics & Communication Engineering",
     type: "Technical Event",
-    participationType: "Individual or Team of 2",
+    participationType: "Team of 2–5 Members",
     fee: "₹150 per Team",
-    date: "Day 2 — 11:00 AM to 03:00 PM",
-    venue: "Fourier Biosignal & DSP Processing Lab (Room 218)",
-    shortDescription: "Extract corrupted biosignals (ECG/EEG) and de-noise speech waveforms submerged in 20dB acoustic interference using custom digital filter banks and wavelets.",
-    detailedDescription: "IEEE SPS brings forth a battle of pure signal processing algorithms. Participants receive severely corrupted audio, radar, and biological waveform datasets. Working within tight computational budgets, they must implement adaptive Kalman filters, wavelet packet decompositions, or low-latency neural acoustic denoisers.",
+    date: "20 January 2027 • 9:00 AM – 2:30 PM",
+    venue: "VLSI Lab and ECE Seminar Hall, Jeppiaar Engineering College (Autonomous)",
+    shortDescription: "BIDS AND BITS is a hands-on electronics challenge in four rounds: solve a signal-themed escape room, bid for components in an auction, build a working circuit while decoding hidden signals, and pitch your prototype.",
+    detailedDescription: "BIDS AND BITS, organised by the IEEE Signal Processing Society (IEEE SPS) in collaboration with the Department of ECE as part of ASEMIC 2K27, is a one-day electronics build-a-thon testing technical knowledge, strategy, and innovation across four dynamic rounds.",
     objectives: [
-      "Master real-time IIR/FIR filter synthesis and pole-zero placement.",
-      "Isolate biological features (QRS complexes, alpha waves) from motion artifacts.",
-      "Maximize Signal-to-Noise Ratio (SNR) while minimizing phase distortion."
+      "Solve escape-room themed quiz questions and puzzles on signals, communication systems, and basic electronics.",
+      "Manage an auction budget strategically to acquire electronic components and integrate mystery components.",
+      "Build a working circuit, unlock bonus components via signal-decoding tasks, and pitch the final prototype."
     ],
     rounds: [
       {
         roundNumber: 1,
-        title: "Frequency Domain Analysis & Filter Synthesis",
-        duration: "45 Minutes",
-        description: "Solving z-transform equations, filter design constraints, and sampling theorem edge cases under aliasing conditions."
+        title: "Signal Escape (Quiz Challenge)",
+        duration: "9:45 AM – 10:15 AM",
+        description: "Solve escape-room themed quiz questions and puzzles on signals, communication systems, and basic electronics."
       },
       {
         roundNumber: 2,
-        title: "Live Real-Time Signal Denoising Benchmark",
-        duration: "2 Hours",
-        description: "Participants run their filter pipelines against blind test audio and telemetry streams; graded by automated SNR and perceptual quality metrics."
+        title: "The Component Auction",
+        duration: "10:30 AM – 11:00 AM",
+        description: "Receive a development board and bid for electronic components within a fixed budget; mystery components must be used in the final circuit."
+      },
+      {
+        roundNumber: 3,
+        title: "Build & Decode",
+        duration: "11:00 AM – 12:45 PM",
+        description: "Design and build a working circuit using auctioned and mystery components, and unlock one extra component via signal-decoding tasks."
+      },
+      {
+        roundNumber: 4,
+        title: "Pitch Your Innovation",
+        duration: "1:30 PM – 2:30 PM",
+        description: "Present your prototype to the jury, explaining its concept, working principle, features, and real-world applications."
       }
     ],
     rules: [
-      "MATLAB, Python (SciPy/NumPy), or C/C++ audio frameworks are allowed.",
-      "Pre-trained massive foundation models are disallowed; code must implement DSP principles directly.",
-      "Submissions are evaluated on a standardized blind test dataset."
+      "Participation is open to engineering students (mainly ECE and EEE); teams of 2–5 members must register and pay ₹150 per team.",
+      "Participants must work in teams throughout the event.",
+      "Each team must use a development board provided by the organizers.",
+      "Teams must manage their auction budget carefully. No additional budget will be provided.",
+      "Mystery components provided by the organizers must be incorporated into the final circuit.",
+      "One additional component can only be obtained by successfully completing the signal-decoding tasks.",
+      "Participants must complete each round within the specified time limit.",
+      "Teams are permitted to use only the components purchased during the auction for circuit construction.",
+      "All circuits and prototypes must follow the safety guidelines provided by the organizers.",
+      "The jury's decision will be final."
     ],
     evaluationCriteria: [
-      "Output Signal-to-Noise Ratio (SNR) enhancement (40%)",
-      "Phase linearity and absence of harmonic distortion (25%)",
-      "Computational latency and memory footprint (20%)",
-      "Algorithmic elegance and modular documentation (15%)"
+      "Functionality of the circuit (30%)",
+      "Technical understanding (25%)",
+      "Creativity and innovation (25%)",
+      "Presentation skills (20%)"
     ],
+    prizes: "Winner: Rs. 1,000 Cash Prize + Medals for Winner & Runner-up Teams",
     facultyCoordinatorId: "fac-2",
     studentCoordinatorId: "stu-3",
-    googleFormUrl: "https://docs.google.com/forms/d/e/1FAIpQLSc-PLACEHOLDER-SIGNALCRAFT/viewform",
-    isPlaceholder: true
+    googleFormUrl: "https://forms.gle/1gNFs9XWZNz4MAiY7",
+    isPlaceholder: false
   },
   {
     id: "she-leads-tech",
