@@ -26,7 +26,9 @@ function AppLayout() {
     pathname === '/events/itophos' ||
     pathname === '/events/revanta' ||
     pathname === '/events/techspark' ||
-    pathname === '/events/bids-and-bits';
+    pathname === '/events/bids-and-bits' ||
+    pathname === '/events/novatrix' ||
+    pathname === '/events/voltix';
   const isHome = pathname === '/';
 
   return (

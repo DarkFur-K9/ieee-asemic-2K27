@@ -1,0 +1,126 @@
+IEEE TECHNICAL SYMPOSIUM 2027 - EVENT REQUIREMENT & DATA COLLECTION FORM
+SOCIETY & COLLABORATING DEPARTMENT
+Lead IEEE Society Name: 	
+IEEE Student Branch / Chapter Code: 	 Collaborating Academic Department(s): Electrical and Electronics Engineering (EEE)
+Society Logo Attached (PNG): [ ] Yes [ ] No (Filename: 	)
+Department Logo Attached (PNG): [ ] Yes [ ] No (Filename: 	)
+
+EVENT BASIC INFORMATION
+Official Event Name: VOLTIX
+Event Tagline (Short): Solve it. Build it. Present it.
+Event Date: 20th january 2027
+Event Start & End Time (IST): 9:30AM to 2:00PM Event Mode: [ Ç] Offline [ ] Online [ ] Hybrid Exact Venue / Lab / Hall Name: DSD LAB
+REGISTRATION, ELIGIBILITY & PRIZES
+Registration Fee: Rs. ₹150
+Participation Type: [ ] Individual [ Ç] Team (Min: 2 Max: 3)
+Maximum Team Limit (if any): 	
+Eligibility Criteria (UG/PG/Departments): 		 Registration Deadline: 	
+Unique Google Form Registration URL: 		 Cash Prizes: Winner: Rs. ₹1000 | Runner-up: Rs. 	
+EVENT OVERVIEW & KEY POINTS
+Short Description (2-3 lines for Event Card):
+
+VOLTIX is a three-round technical challenge where participants analyze circuits, identify missing components, build prototypes, and present innovative power and energy solutions. Test your circuit knowledge, creativity, and problem-solving skills!
+
+Detailed Description (for Event Page):
+
+VOLTIX, organized by IEEE Power & Energy Society (PES) in collaboration with the EEE Department, is an interactive, hands-on technical event designed to challenge participants' circuit knowledge and engineering creativity.
+
+The event consists of three exciting rounds: Circuit Decode, Power Play, and Prototype Presentation. Participants will identify missing circuit components, design prototypes using available components on the organizers' website, and present their solutions to a panel of judges.
+The event focuses on developing technical knowledge, logical thinking, speed, accuracy, creativity, and presentation skills.
+Circuit Decode: Identify missing components incomplete circuits within a time limit and earn points based on speed and accuracy.
+Power Play: Select a theme, choose a problem statement, and build a working prototype using the available components on the event website.
+Prototype Presentation: Present your prototype and explain the problem statement, proposed solution, working principle, and practical applications.
+Exciting Competition: Compete across three rounds with a total of 90 points, showcasing your technical knowledge, creativity, and problem-solving abilities.
+
+
+
+
+
+EVENT AGENDA / SCHEDULE & ROUNDS
+Event Agenda:
+
+Time	Activity
+9:30 – 9:45 AM	Rule Announcement
+9:45 – 10:15 AM	Round 1 – Circuit Decode
+10:15 – 10:30 AM	Break
+10:30 – 10:45 AM	Round 1 score Verification
+10:45 – 11:00 AM	Theme Selection
+11:00 AM – 12:00 PM	Round 2 – Power Play
+12:00 – 12:45 PM	Round 3 – Prototype Presentation
+12:45 – 1:30 PM	Lunch Break
+1:30 – 2:00 PM	Round 3 – Prototype Presentation (Continued)
+
+
+ROUNDS:
+
+Round 1 – Circuit Decode (30 minutes):
+Participants are given incomplete circuits with missing components. They must identify the missing components and solve the circuits within 30 minutes. Faster correct solutions earn more points. Every wrong answer will result in a deduction of 3 points.
+
+Time Taken	Points
+Within 10 minutes	25
+Within 15 minutes	20
+Within 20 minutes	15
+20 to 30 minutes	10
+Each wrong answer	−3 points
+
+Scoring: Each incorrect answer in Round 1 deducts 3 points from the team's score.
+Round 2 – Power Play (1 hour):
+After selecting a theme, participants choose a problem statement under that theme and design and build a working prototype on the organizers' website using the available components within 1 hour.
+Round 3 – Prototype Presentation (1 hour 15 minutes):
+Participants pitch their completed prototype to the judges, explaining the problem statement, their solution, the working principle, and practical applications.
+
+
+RULES & REGULATIONS
+Each team must have 2 to 3 members.
+Participants must complete each round within the specified time limit.
+Time taken in Round 1 will be recorded by the organizers and points awarded according to the time slabs above.
+In Round 2, prototypes must be built on the organizers' website using only the components provided.
+Each wrong answer in Round 1 carries a 3-point deduction.
+In Round 3, the presentation must address the condition or problem given by the organizers.
+The judge's decision will be final.
+
+JUDGING CRITERIA
+JURY MEMBERS (IF CONFIRMED)
+
+Jury 1 - Name, Designation, Dept, Institution, Expertise, Years of Exp: 	 Jury 2 - Name, Designation, Dept, Institution, Expertise, Years of Exp: 	 Jury 3 - Name, Designation, Dept, Institution, Expertise, Years of Exp: 	
+EVENT LEADERSHIP & COORDINATORS
+Faculty Coordinator: Name: 	| Dept: 	| Phone: 	| Email:
+
+Student Event Lead: Name: Lakshmi Gandan S | Phone: 9003156197 | Email: lakshmigandan53@gmail.com
+Student Event Co-Lead: Name: K R Jai Saradhi | Phone: 9884217183 | Email: jaisaradhi042@gmail.com
+
+REQUIRED MEDIA & ASSETS CHECKLIST
+[ ] Event Logo (PNG/JPEG, high resolution)
+
+
+
+
+
+
+
+
+[ ] Event Poster (PNG/JPEG)
+
+
+
+
+
+
+
+
+
+
+[] Society Logo & Department Logo (PNG)
+
+
+
+Society Logo	Department Logo
+
+
+
+[ ] Student Event Lead & Co-Lead Photographs (PNG/JPEG)
+
+Lakshmi Gandan S (Event Lead)	K R Jai Saradhi (Event Co-Lead)
+
+[ ] Jury Member Photographs (if confirmed)
+[ ] Department / Lab Photographs (for Collaboration Partner slideshow)

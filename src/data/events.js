@@ -6,6 +6,9 @@ import msRahulPhoto from '../assets/aeronex/ms_rahul.png';
 import dharshiniPhoto from '../assets/aeronex/dharshini.png';
 import vethikaPhoto from '../assets/itophos/vethika.png';
 import techsparkLogo from '../assets/events/techspark.png';
+import bidsAndBitsLogo from '../assets/events/bids_and_bits.png';
+import novatrixLogo from '../assets/events/novatrix.png';
+import voltixLogo from '../assets/events/voltix.png';
 import rindhyaPhoto from '../assets/techspark/rindhya.png';
 import sayuriPhoto from '../assets/techspark/sayuri.png';
 import mbaDeptLogo from '../assets/business/mba_logo.png';
@@ -417,260 +420,125 @@ export const eventsData = [
     isPlaceholder: false
   },
   {
-    id: "algo-nexus",
-    name: "AlgoNexus: Distributed Systems Hackathon",
-    tagline: "High-Throughput Concurrency & Distributed Consensus Under Extreme Load",
-    leadSocietyId: "cs",
-    leadSocietyName: "IEEE Computer Society",
-    departmentId: "cse",
-    departmentName: "Computer Science & Engineering",
-    type: "Technical Event",
-    participationType: "Team of 2–3 Members",
-    fee: "₹250 per Team",
-    date: "Day 1 — 10:30 AM to 04:30 PM",
-    venue: "Turing High Performance Computing Lab (Room 302)",
-    shortDescription: "A high-intensity algorithmic marathon challenging teams to architect distributed consensus algorithms, optimize cache hierarchies, and survive simulated node failures.",
-    detailedDescription: "AlgoNexus simulates mission-critical engineering under adversarial network conditions. Participating teams must solve complex distributed systems puzzles, implement raft consensus mechanisms, minimize network latency between distributed nodes, and ensure fault-tolerant data storage under heavy concurrent throughput.",
-    objectives: [
-      "Demonstrate algorithmic mastery in distributed systems and graph theory.",
-      "Implement resilient consensus and low-latency serialization protocols.",
-      "Analyze memory profiling and optimize cache locality under concurrent workloads."
-    ],
-    rounds: [
-      {
-        roundNumber: 1,
-        title: "Algorithmic Precision & Complexity Sieve",
-        duration: "90 Minutes",
-        description: "Teams tackle 5 intense algorithmic challenges on distributed state machines, cache invalidation, and custom memory allocators with strict execution time constraints."
-      },
-      {
-        roundNumber: 2,
-        title: "Chaos Engineering & Live Fault-Tolerance Sprint",
-        duration: "3 Hours",
-        description: "Teams deploy their cluster node solution into a live sandbox where synthetic latency spikes, packet drops, and node kills are injected in real time. Scored on uptime and transaction throughput."
-      }
-    ],
-    rules: [
-      "Allowed languages: C++, Rust, Go, or Java for optimal performance benchmarking.",
-      "External code generation AI tools and unverified packages are strictly prohibited during the live evaluation phase.",
-      "Teams must submit working containerized binaries with clear performance profiling logs.",
-      "Decisions of the IEEE Computer Society technical jury are final and binding."
-    ],
-    evaluationCriteria: [
-      "Algorithmic correctness and handling of edge-case partitions (35%)",
-      "Benchmarked throughput and memory efficiency (25%)",
-      "Fault tolerance and recovery speed during Chaos injections (25%)",
-      "Code structure, concurrency safety, and documentation clarity (15%)"
-    ],
-    facultyCoordinatorId: "fac-1",
-    studentCoordinatorId: "stu-2",
-    googleFormUrl: "https://docs.google.com/forms/d/e/1FAIpQLSc-PLACEHOLDER-ALGONEXUS/viewform",
-    isPlaceholder: true
-  },
-  {
-    id: "net-architect",
-    name: "NetArchitect: 5G/6G Protocol Design Challenge",
-    tagline: "Ultra-Reliable Low-Latency Telecommunications Protocol Optimization",
+    id: "novatrix",
+    name: "NOVATRIX",
+    tagline: "Think • Decode • Debug • Innovate",
+    logo: novatrixLogo,
     leadSocietyId: "comsoc",
-    leadSocietyName: "IEEE Communications Society",
-    departmentId: "ece",
-    departmentName: "Electronics & Communication Engineering",
+    leadSocietyName: "IEEE Computer Society & Communication Society",
+    departmentId: "mca",
+    departmentName: "Master of Computer Applications (MCA)",
     type: "Technical Event",
-    participationType: "Team of 2 Members",
-    fee: "₹200 per Team",
-    date: "Day 1 — 11:00 AM to 03:30 PM",
-    venue: "Shannon Telecommunications & RF Center (Room 214)",
-    shortDescription: "Design, simulate, and stress-test packet scheduling and beamforming protocols in simulated 5G massive MIMO and non-terrestrial satellite communication links.",
-    detailedDescription: "Organized by IEEE ComSoc, this premier networking contest pits communication engineers against real-world RF challenges. Contestants configure packet schedulers, analyze constellation diagrams, mitigate Doppler shift in satellite uplinks, and balance spectral efficiency against battery power constraints in edge base stations.",
+    participationType: "Team of 2–3 Members (College & School Categories)",
+    fee: "School: FREE | IEEE: ₹100 | Non-IEEE: ₹200",
+    date: "20 January 2027 (Thursday) • 8:00 AM – 2:30 PM",
+    venue: "Jeppiaar EduCity (On-Campus Classroom)",
+    shortDescription: "NOVATRIX – The Offline Technology Challenge is a two-session competition for College (MCA) and School students featuring Digital Detectives (40%) and The Application Arena (60%).",
+    detailedDescription: "NOVATRIX, presented by ASEMIC 2K27 in association with IEEE Computer Society & IEEE Communication Society and in collaboration with the Department of MCA, is a two-session offline technology competition with separate College (MCA Technical Championship) and School (School Innovation Championship) categories.",
     objectives: [
-      "Deep-dive into URLLC (Ultra-Reliable Low-Latency Communication) design.",
-      "Model beamforming and Doppler mitigation in simulated LEO satellite constellations.",
-      "Optimize QoS (Quality of Service) resource allocation algorithms."
+      "Solve progressive digital investigation challenges across secret message decoding, cybersecurity, logic puzzles, and code debugging.",
+      "Design and build an offline application prototype with database design (MCA) or paper-based UI & flowchart (School).",
+      "Strengthen analytical thinking, system design, teamwork, and technical presentation."
     ],
     rounds: [
       {
         roundNumber: 1,
-        title: "RF Telemetry & Link Budget Analysis",
-        duration: "60 Minutes",
-        description: "Rigorous paper-and-MATLAB sprint solving multi-carrier modulation, path loss modeling, and bit error rate (BER) minimization under Rayleigh fading."
+        title: "Session 1 – The Digital Detectives",
+        duration: "09:30 AM – 10:15 AM",
+        description: "Act as digital investigators across 4 activities: Secret Message Decoding (25 pts), Cybersecurity Quiz (25 pts), Logical Puzzles (25 pts), and Find the Error (25 pts)."
       },
       {
         roundNumber: 2,
-        title: "NS3 / MATLAB Network Protocol Simulation",
-        duration: "2.5 Hours",
-        description: "Contestants build a protocol module to schedule bandwidth dynamically for hundreds of high-mobility nodes while maintaining sub-5ms jitter."
+        title: "Session 2 – The Application Arena",
+        duration: "10:30 AM – 12:00 PM",
+        description: "Tackle a real-world problem statement offline: MCA teams build a working prototype & SQLite DB using VS Code/Python; School teams present paper-based UI & flowcharts."
       }
     ],
     rules: [
-      "Standard NS-3, MATLAB/Simulink, or Python RF toolboxes are permitted.",
-      "All configuration parameter files must be submitted alongside graphical BER plots.",
-      "Participants are expected to explain mathematical rationale during oral defense."
+      "Each team must have 2–3 members (separate College/MCA and School categories).",
+      "Complete challenges within the given time.",
+      "Follow the challenge sequence to unlock the next clue.",
+      "All activities will be conducted completely offline (no internet required).",
+      "MCA teams must submit technical deliverables, while school teams must submit paper-based designs.",
+      "Judges' decisions are final."
     ],
     evaluationCriteria: [
-      "Mathematical rigor and link budget feasibility (30%)",
-      "Simulation throughput, jitter minimization, and spectral efficiency (35%)",
-      "Adaptability to dynamic noise levels (20%)",
-      "Oral defense before IEEE ComSoc reviewers (15%)"
+      "Session 1 – The Digital Detectives (40% of overall score)",
+      "Session 2 – The Application Arena (60% of overall score)",
+      "Session 2 Breakdown: Innovation (25), Technical Implementation (25), Practical Usefulness (20), Presentation (15), Teamwork (15)"
     ],
+    prizes: "College & School Winners: Cash Prize + Trophy + Certificate | Runners-up: Trophy + Certificate",
     facultyCoordinatorId: "fac-2",
     studentCoordinatorId: "stu-3",
-    googleFormUrl: "https://docs.google.com/forms/d/e/1FAIpQLSc-PLACEHOLDER-NETARCHITECT/viewform",
-    isPlaceholder: true
+    googleFormUrl: "https://docs.google.com/forms/d/e/1FAIpQLSe1X_8TRS-PPSnZn6tVrrIjElwgF7F0YeXdtNdNVdDn2kObzQ/viewform?usp=header",
+    isPlaceholder: false
   },
   {
-    id: "grid-surge",
-    name: "GridSurge: Autonomous Microgrid Simulation",
-    tagline: "Dynamic Load Balancing, Renewables Integration & Smart Grid Resilience",
+    id: "voltix",
+    name: "VOLTIX",
+    tagline: "Solve it. Build it. Present it.",
+    logo: voltixLogo,
     leadSocietyId: "pes",
     leadSocietyName: "IEEE Power & Energy Society",
     departmentId: "eee",
     departmentName: "Electrical & Electronics Engineering",
     type: "Technical Event",
     participationType: "Team of 2–3 Members",
-    fee: "₹200 per Team",
-    date: "Day 2 — 09:30 AM to 01:30 PM",
-    venue: "Tesla Power Systems & Drives Laboratory (Room 105)",
-    shortDescription: "Engineer and stabilize an islanded microgrid subjected to solar intermittency, peak industrial load spikes, and simulated transmission line faults.",
-    detailedDescription: "IEEE PES presents GridSurge, a hardcore simulation challenge targeting the future of green power transmission. Teams utilize specialized grid simulation environments to formulate automated frequency regulation, battery energy storage system (BESS) dispatch, and reactive power compensation.",
+    fee: "IEEE: ₹100 | Non-IEEE: ₹150",
+    date: "20 January 2027 • 9:00 AM – 2:30 PM",
+    venue: "DSD Lab, Jeppiaar EduCity (Offline)",
+    shortDescription: "VOLTIX is a three-round technical challenge where participants analyze circuits, identify missing components, build prototypes, and present innovative power and energy solutions.",
+    detailedDescription: "VOLTIX, organized by IEEE Power & Energy Society (PES) in collaboration with the Department of EEE, is an interactive, hands-on technical event designed to challenge participants' circuit knowledge and engineering creativity across three rounds: Circuit Decode, Power Play (Build Prototype), and Prototype Presentation.",
     objectives: [
-      "Model dynamic microgrid behavior with volatile renewable energy inputs.",
-      "Implement PID/Fuzzy logic control for frequency and voltage droop stabilization.",
-      "Prevent catastrophic cascading blackouts during sudden high-capacity load disconnects."
+      "Identify missing components in incomplete circuits within a time limit and earn speed-based points.",
+      "Select a theme, choose a problem statement, and build a working prototype on the organizers' website.",
+      "Present the prototype's working principle, solution, and practical applications to the judges."
     ],
     rounds: [
       {
         roundNumber: 1,
-        title: "Power Flow Analysis & Fault Detection Screening",
-        duration: "60 Minutes",
-        description: "Analytical round calculating bus admittance matrices, symmetrical components, and optimal capacitor placement."
+        title: "Round 1 – Circuit Decode",
+        duration: "9:45 AM – 10:15 AM (30 Min)",
+        description: "Identify missing components in incomplete circuits. Points are awarded by speed (≤10 min: 25 pts, ≤15 min: 20 pts, ≤20 min: 15 pts, 20–30 min: 10 pts; −3 pts per wrong answer)."
       },
       {
         roundNumber: 2,
-        title: "Live Grid Interconnect & Frequency Regulation",
-        duration: "2 Hours",
-        description: "Teams tune closed-loop controllers in MATLAB/Simulink/OpenDSS while real-time solar irradiance drops and fault impulses are applied."
+        title: "Round 2 – Power Play (Build Prototype)",
+        duration: "11:00 AM – 12:00 PM (1 Hr)",
+        description: "Select a theme, pick a problem statement, and design and build a working prototype on the organizers' website using the provided components."
+      },
+      {
+        roundNumber: 3,
+        title: "Round 3 – Present Prototype",
+        duration: "12:00 PM – 2:00 PM",
+        description: "Pitch your completed prototype to the judges, explaining the problem statement, proposed solution, working principle, and practical applications."
       }
     ],
     rules: [
-      "Teams may bring their own laptops with pre-configured power simulation suites.",
-      "Models must adhere to standard IEEE 14-bus and 33-bus distribution test cases.",
-      "Voltage must remain within ±5% tolerance throughout the test scenario."
+      "Each team must have 2 to 3 members.",
+      "Participants must complete each round within the specified time limit.",
+      "Time taken in Round 1 will be recorded by the organizers and points awarded according to the speed slabs.",
+      "In Round 2, prototypes must be built on the organizers' website using only the components provided.",
+      "Each wrong answer in Round 1 carries a 3-point deduction.",
+      "In Round 3, the presentation must address the condition or problem given by the organizers.",
+      "The judge's decision will be final."
     ],
     evaluationCriteria: [
-      "Grid stability margins and frequency restoration speed (40%)",
-      "Economic dispatch efficiency and renewable utilization (30%)",
-      "Protection coordination and breaker tripping sequence (20%)",
-      "Technical report quality (10%)"
+      "Round 1 Speed & Accuracy (up to 25 pts, −3 per wrong answer)",
+      "Round 2 Prototype Implementation on Event Platform",
+      "Round 3 Technical Pitch, Working Principle & Practical Applications (Total 90 pts)"
     ],
+    prizes: "Winner: Rs. 1,000 Cash Prize",
     facultyCoordinatorId: "fac-4",
     studentCoordinatorId: "stu-1",
-    googleFormUrl: "https://docs.google.com/forms/d/e/1FAIpQLSc-PLACEHOLDER-GRIDSURGE/viewform",
-    isPlaceholder: true
-  },
-  {
-    id: "quantum-photon",
-    name: "OptiCore: Photonic Circuit & Optical Sensor Design",
-    tagline: "Nanophotonic Waveguides, Laser Telemetry & Quantum Optics Modeling",
-    leadSocietyId: "photonics",
-    leadSocietyName: "IEEE Photonics Society",
-    departmentId: "ece",
-    departmentName: "Electronics & Communication Engineering",
-    type: "Technical Event",
-    participationType: "Individual or Team of 2",
-    fee: "₹150 per Team",
-    date: "Day 2 — 10:00 AM to 02:00 PM",
-    venue: "Raman Photonics & Optoelectronics Lab (Room 408)",
-    shortDescription: "Model on-chip optical waveguides, Ring Resonators, and optical biosensors for next-generation silicon photonics coprocessors.",
-    detailedDescription: "The IEEE Photonics Society challenges participants to harness electromagnetic wavefronts for computational acceleration. Contestants simulate light propagation through silicon waveguides, minimize bending losses, optimize extinction ratios in Mach-Zehnder interferometers, and design high-sensitivity refractive index sensors.",
-    objectives: [
-      "Design low-loss silicon-on-insulator (SOI) optical waveguides.",
-      "Simulate Mach-Zehnder optical modulators for high-bandwidth data transmission.",
-      "Evaluate modal dispersion and Q-factor in optical micro-cavities."
-    ],
-    rounds: [
-      {
-        roundNumber: 1,
-        title: "Waveguide Optics & Maxwell Equations Sprint",
-        duration: "45 Minutes",
-        description: "Rigorous theoretical and numerical evaluation on wave optics, polarization states, and optical dispersion compensation."
-      },
-      {
-        roundNumber: 2,
-        title: "FDTD Optical Simulation & Sensor Benchmark",
-        duration: "2 Hours",
-        description: "Contestants use open-source or academic FDTD simulators to engineer a biosensing ring resonator with maximum resonance wavelength shift per refractive index unit (RIU)."
-      }
-    ],
-    rules: [
-      "Open-source tools (Meep, PyFDTD, Lumerical evaluation) or mathematical models are accepted.",
-      "All physical dimension parameters must fall within standard foundry DRC rules (220nm silicon thickness).",
-      "Clear field profile plots must be demonstrated to the review committee."
-    ],
-    evaluationCriteria: [
-      "Optical field confinement and propagation loss minimization (35%)",
-      "Device sensitivity and quality factor (Q-factor) (35%)",
-      "Physical fabricability and adherence to silicon photonics design rules (20%)",
-      "Presentation and analytical clarity (10%)"
-    ],
-    facultyCoordinatorId: "fac-2",
-    studentCoordinatorId: "stu-3",
-    googleFormUrl: "https://docs.google.com/forms/d/e/1FAIpQLSc-PLACEHOLDER-OPTICORE/viewform",
-    isPlaceholder: true
-  },
-  {
-    id: "tech-for-good",
-    name: "Humanitarian TechSprint: Frugal Hardware Innovation",
-    tagline: "Engineering Empathetic Solutions for Disaster Relief, Healthcare & Rural Sustainability",
-    leadSocietyId: "sight",
-    leadSocietyName: "IEEE SIGHT",
-    departmentId: "cse",
-    departmentName: "Interdisciplinary Research / CSE / ECE",
-    type: "Technical Event",
-    participationType: "Team of 2–4 Members",
-    fee: "₹200 per Team",
-    date: "Day 1 — 01:00 PM to 05:00 PM",
-    venue: "Innovation & Humanitarian Prototyping FabLab (Ground Floor)",
-    shortDescription: "Showcase working technical prototypes, embedded sensor nodes, or software architectures engineered to resolve crucial humanitarian and environmental challenges.",
-    detailedDescription: "IEEE SIGHT champions technology with purpose. Teams present real functional prototypes addressing assistive mobility, low-cost diagnostic screening, clean water telemetry, off-grid emergency mesh communication, or climate impact sensing in marginalized communities.",
-    objectives: [
-      "Engineer robust, field-deployable solutions with frugal bill-of-materials (BOM).",
-      "Demonstrate live functional sensing, telemetry, or diagnostic capability.",
-      "Formulate sustainable life-cycle models for real community deployment."
-    ],
-    rounds: [
-      {
-        roundNumber: 1,
-        title: "Technical Feasibility & Architecture Scrutiny",
-        duration: "60 Minutes",
-        description: "Rigorous technical pitch, circuit design breakdown, bill of materials review, and community impact defense."
-      },
-      {
-        roundNumber: 2,
-        title: "Live Hardware/Software Stress Demonstration",
-        duration: "2 Hours",
-        description: "Real-time demonstration under simulated adverse conditions (low battery, zero cellular signal, high noise environment)."
-      }
-    ],
-    rules: [
-      "Working prototype or verified hardware testbench is mandatory.",
-      "Projects must be technically sound, reproducible, and economically viable for community scaling.",
-      "Teams must submit detailed circuit schematics and firmware repositories."
-    ],
-    evaluationCriteria: [
-      "Technical rigor and engineering ingenuity (35%)",
-      "Demonstrated functional readiness and field resilience (30%)",
-      "Frugality and affordability of implementation (20%)",
-      "Measurable humanitarian and community impact (15%)"
-    ],
-    facultyCoordinatorId: "fac-3",
-    studentCoordinatorId: "stu-4",
-    googleFormUrl: "https://docs.google.com/forms/d/e/1FAIpQLSc-PLACEHOLDER-TECHFORGOOD/viewform",
-    isPlaceholder: true
+    googleFormUrl: "",
+    isPlaceholder: false
   },
   {
     id: "bids-and-bits",
     name: "BIDS AND BITS",
     tagline: "Bid It. Build It. Pitch It.",
+    logo: bidsAndBitsLogo,
     leadSocietyId: "sps",
     leadSocietyName: "IEEE Signal Processing Society",
     departmentId: "ece",
@@ -736,104 +604,5 @@ export const eventsData = [
     studentCoordinatorId: "stu-3",
     googleFormUrl: "https://forms.gle/1gNFs9XWZNz4MAiY7",
     isPlaceholder: false
-  },
-  {
-    id: "she-leads-tech",
-    name: "AdaInov: Autonomous AI & Edge Computing Sprint",
-    tagline: "High-Performance Edge AI, Model Quantization & Autonomous Systems",
-    leadSocietyId: "wie",
-    leadSocietyName: "IEEE Women in Engineering",
-    departmentId: "aids",
-    departmentName: "AI & Data Science / IT",
-    type: "Technical Event",
-    participationType: "Team of 2–3 (Must have at least one woman engineer)",
-    fee: "₹200 per Team",
-    date: "Day 1 — 10:00 AM to 03:00 PM",
-    venue: "Ada Lovelace Computing Center (Room 401)",
-    shortDescription: "Deploy quantized neural networks onto embedded edge architectures for real-time robotic vision and drone telemetry under strict power limits.",
-    detailedDescription: "Organized by IEEE WIE, AdaInov is an advanced AI engineering challenge designed to cultivate technical excellence. Teams are provided resource-constrained edge hardware simulators (representing IoT drones and medical micro-devices). The challenge is to compress large vision-language models, apply int8 quantization, and maintain 95%+ precision at 60 FPS.",
-    objectives: [
-      "Implement model pruning, distillation, and tensor quantization techniques.",
-      "Optimize inference pipelines on simulated edge accelerators (NPU/GPU).",
-      "Solve low-latency real-time spatial object detection and tracking."
-    ],
-    rounds: [
-      {
-        roundNumber: 1,
-        title: "Quantization & Architectural Pruning Sprint",
-        duration: "90 Minutes",
-        description: "Teams receive a bloated 500MB convolutional/transformer model and must compress it below 25MB while preserving core classification accuracy."
-      },
-      {
-        roundNumber: 2,
-        title: "Edge Hardware Inference Live Benchmark",
-        duration: "2.5 Hours",
-        description: "Deploying compressed models onto benchmark rigs simulating micro-watt power constraints. Tested against adverse camera glare and occlusion."
-      }
-    ],
-    rules: [
-      "PyTorch, ONNX Runtime, TensorRT, or TensorFlow Lite allowed.",
-      "Hardware benchmark tests will run on standard Linux edge testbeds.",
-      "Teams must maintain at least 50% women representation in alignment with WIE charter."
-    ],
-    evaluationCriteria: [
-      "Inference speedup (FPS) and memory compression ratio (35%)",
-      "Preservation of F1-Score on unseen test data (30%)",
-      "Energy consumption profile during continuous inference (20%)",
-      "Architecture design documentation and code hygiene (15%)"
-    ],
-    facultyCoordinatorId: "fac-3",
-    studentCoordinatorId: "stu-4",
-    googleFormUrl: "https://docs.google.com/forms/d/e/1FAIpQLSc-PLACEHOLDER-ADAINOV/viewform",
-    isPlaceholder: true
-  },
-  {
-    id: "cyber-sentinel",
-    name: "CyberSentinel: Binary Exploitation & Defense CTF",
-    tagline: "Memory Corruption, Reverse Engineering & Zero-Day Patching Arena",
-    leadSocietyId: "cs",
-    leadSocietyName: "IEEE Computer Society",
-    departmentId: "it",
-    departmentName: "Information Technology",
-    type: "Technical Event",
-    participationType: "Team of 2 Members",
-    fee: "₹250 per Team",
-    date: "Day 2 — 10:00 AM to 04:00 PM",
-    venue: "Cyber Defense & Penetration Testing War Room (Room 310)",
-    shortDescription: "A military-grade Capture The Flag tournament covering Linux kernel exploitation, heap overflows, cryptographic flaws, and live binary patching.",
-    detailedDescription: "IEEE Computer Society hosts CyberSentinel, an intense technical war-game. Competitors reverse-engineer obfuscated binaries, identify zero-day vulnerabilities in mock industrial SCADA firmwares, bypass ASLR/DEP mitigations via Return-Oriented Programming (ROP), and patch vulnerable endpoints against automated adversary bots.",
-    objectives: [
-      "Reverse engineer compiled ELF and PE binaries using disassemblers.",
-      "Craft weaponized proof-of-concept exploits for memory corruption vulnerabilities.",
-      "Deploy robust kernel-level security mitigations without breaking operational services."
-    ],
-    rounds: [
-      {
-        roundNumber: 1,
-        title: "Jeopardy-Style Reverse Engineering Sprint",
-        duration: "2 Hours",
-        description: "Teams solve 8 progressive flags across reverse engineering, custom cryptosystems, and web assembly vulnerabilities."
-      },
-      {
-        roundNumber: 2,
-        title: "Attack-Defense Binary Patching Arena",
-        duration: "3 Hours",
-        description: "Teams defend their own virtual server running proprietary network services while probing and exploiting opposing teams' unpatched services."
-      }
-    ],
-    rules: [
-      "Standard CTF rules apply: DoS attacks on competition infrastructure are strictly prohibited.",
-      "Disassemblers (Ghidra, IDA Pro Free, Radare2, GDB/Pwndbg) are permitted.",
-      "All exploits must be documented with python exploit scripts."
-    ],
-    evaluationCriteria: [
-      "Cumulative CTF score and speed of first blood flags (50%)",
-      "Service uptime during the Attack-Defense phase (30%)",
-      "Quality of writeups and vulnerability mitigation code (20%)"
-    ],
-    facultyCoordinatorId: "fac-1",
-    studentCoordinatorId: "stu-2",
-    googleFormUrl: "https://docs.google.com/forms/d/e/1FAIpQLSc-PLACEHOLDER-CYBERSENTINEL/viewform",
-    isPlaceholder: true
   }
 ];

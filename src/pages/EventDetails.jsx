@@ -13,6 +13,8 @@ import AeronexLanding from './AeronexLanding';
 import ItophosLanding from './ItophosLanding';
 import TechSparkLanding from './TechSparkLanding';
 import BidsAndBitsLanding from './BidsAndBitsLanding';
+import NovatrixLanding from './NovatrixLanding';
+import VoltixLanding from './VoltixLanding';
 import eventDateImg from '../assets/revanta/event_date_and_time.jpg';
 import registrationFeeImg from '../assets/revanta/registration_fee.jpg';
 import prizeImg from '../assets/revanta/prize.jpg';
@@ -52,6 +54,14 @@ export default function EventDetails() {
 
   if (event?.id === 'bids-and-bits') {
     return <BidsAndBitsLanding event={event} />;
+  }
+
+  if (event?.id === 'novatrix') {
+    return <NovatrixLanding event={event} />;
+  }
+
+  if (event?.id === 'voltix') {
+    return <VoltixLanding event={event} />;
   }
 
   if (!event) {
