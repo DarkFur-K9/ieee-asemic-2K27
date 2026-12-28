@@ -40,7 +40,7 @@ h1{font-family:var(--font-display);font-size:clamp(2rem,6vw,3.8rem);line-height:
 .btn:hover,.btn:focus-visible{border-color:var(--emerald-glow);box-shadow:0 0 20px rgba(0,168,107,.35),0 0 10px rgba(221,175,50,.18);transform:translateY(-2px);outline:none}.btn.primary:hover,.btn.primary:focus-visible{border-color:var(--gold-warm);box-shadow:0 0 24px rgba(221,175,50,.45),0 0 14px rgba(0,168,107,.22)}
 .btn.primary{background:linear-gradient(180deg,#ffd76a,#b8861f);color:#0b0f0c;border-color:#ffd76a}
 @keyframes up{to{opacity:1;transform:none}}
-@media(max-width:640px){.streaks i:nth-child(n+2){display:none}.circuits{inset:0;width:100%;height:100%}.circuits path{stroke-width:1.6;opacity:.65;filter:drop-shadow(0 0 3px rgba(245,197,66,.55))}.circuits circle{filter:drop-shadow(0 0 5px rgba(255,157,28,.85))}.btn{width:100%;max-width:280px;text-align:center}}
+@media(max-width:640px){.hero{padding:2.5rem 1.25rem}.streaks i:nth-child(n+2){display:none}.circuits{inset:0;width:100%;height:100%}.circuits path{stroke-width:1.5;opacity:.7;filter:drop-shadow(0 0 3px rgba(245,197,66,.5))}.circuits path.em-path{opacity:.65;filter:drop-shadow(0 0 4px rgba(0,168,107,.6))}.circuits circle{filter:drop-shadow(0 0 5px rgba(255,157,28,.85))}.circuits circle.em-node{filter:drop-shadow(0 0 5px rgba(0,168,107,.85))}.btn{width:100%;max-width:280px;text-align:center}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01s!important;animation-delay:0s!important}.orbit,.streaks{display:none}}
 </style></head><body>
 <!-- Replace #events / #register with your existing routes or links -->
@@ -51,22 +51,29 @@ h1{font-family:var(--font-display);font-size:clamp(2rem,6vw,3.8rem);line-height:
 <canvas id="p" aria-hidden="true"></canvas>
 <div class="stage"><div class="logo" role="img" aria-label="ASEMIC 2K27"></div><div class="pulse"></div><div class="sheen"></div>
 <svg class="orbit" viewBox="0 0 2172 724"><ellipse cx="1135" cy="340" rx="627" ry="190" transform="rotate(-29.6 1135 340)" pathLength="1090"/></svg></div>
-<div class="copy"><h1>ASEMIC 2K27</h1><p class="tag">Your official tagline here</p><p class="desc">Your existing short symposium description goes here.</p>
+<div class="copy"><h1>ASEMIC 2K27</h1><p class="tag">NATIONAL LEVEL IEEE TECHNICAL SYMPOSIUM</p><p class="desc">ASEMIC 2K27 is a platform for students to showcase their technical skills, innovative ideas, and creativity through engaging events and challenges. It aims to encourage collaboration, critical thinking, and real-world problem-solving while fostering technological excellence.</p>
 <div class="cta"><a class="btn" href="#events" onclick="if(window.parent!==window){event.preventDefault();window.parent.postMessage({type:'scrollTo',target:'events'},'*');}">EXPLORE EVENTS</a><a class="btn primary" href="#events" onclick="if(window.parent!==window){event.preventDefault();window.parent.postMessage({type:'scrollTo',target:'events'},'*');}">REGISTER NOW</a></div></div>
 </section>
 <script>
 (()=>{
 const NS="http://www.w3.org/2000/svg",g=document.getElementById('c');
 // circuits: [path, delay, hideOnMobile]
-const LD=[["M0 300H220L270 350H480",0,0],["M0 450H160L210 500H420L460 540",.06,0],["M0 600H300L350 560H560",.12,1],["M0 180H140L190 230H380",.18,1]];
-const LM=[["M0 58H62L88 84H128",0,0],["M0 104H42L66 128H98",.06,0],["M0 154H28L46 172",.12,0],["M0 698H46L70 674H106",.10,0],["M0 744H74L98 720H136",.16,0]];
-const cs=document.querySelector(".circuits");let lastMob=null;
-function buildCircuits(){const mob=innerWidth<=640;if(mob===lastMob)return;lastMob=mob;g.innerHTML="";const vw=mob?400:1600,vh=mob?800:900,list=mob?LM:LD,nr=mob?3.8:5;
+const LD=[["M0 300H220L270 350H480",0,0],["M0 450H160L210 500H420L460 540",.06,1],["M0 600H300L350 560H560",.12,0],["M0 180H140L190 230H380",.18,1]];
+const cs=document.querySelector(".circuits");let lastKey="";
+function buildCircuits(){const mob=innerWidth<=640;const rw=Math.round(cs?.clientWidth||innerWidth),rh=Math.round(cs?.clientHeight||innerHeight);const key=mob?`m:${rw}x${rh}`:"d";if(key===lastKey)return;lastKey=key;g.innerHTML="";
+const vw=mob?rw:1600,vh=mob?rh:900,nr=mob?3.2:5;
+const list=mob?[
+  [`M0 24H${Math.round(vw*.16)}L${Math.round(vw*.16+20)} 44H${Math.round(vw*.33)}`,0,0],
+  [`M0 54H${Math.round(vw*.1)}L${Math.round(vw*.1+18)} 72H${Math.round(vw*.23)}`,.06,1],
+  [`M0 84H${Math.round(vw*.05)}L${Math.round(vw*.05+14)} 98H${Math.round(vw*.13)}`,.12,0],
+  [`M0 ${vh-54}H${Math.round(vw*.1)}L${Math.round(vw*.1+18)} ${vh-72}H${Math.round(vw*.24)}`,.10,1],
+  [`M0 ${vh-24}H${Math.round(vw*.16)}L${Math.round(vw*.16+20)} ${vh-44}H${Math.round(vw*.34)}`,.16,0]
+]:LD;
 if(cs){cs.setAttribute("viewBox",`0 0 ${vw} ${vh}`);cs.setAttribute("preserveAspectRatio",mob?"none":"xMidYMid slice")}
-const mk=(d,dl,m,x)=>{const p=document.createElementNS(NS,'path');p.setAttribute('d',d);p.setAttribute('pathLength',1);p.style.animationDelay=(0.3+dl)+'s';if(m)p.classList.add('m-hide');if(x)p.setAttribute('transform',`translate(${vw} 0) scale(-1 1)`);g.appendChild(p);
-let cx=0,cy=0,cmd=d.match(/[MHVL][^MHVL]*/g);cmd.forEach(c=>{const t=c[0],v=c.slice(1).trim().split(/\s+/).map(Number);if(t=='M'||t=='L'){cx=v[0];cy=v[1]}else if(t=='H')cx=v[0];else cy=v[0]});
-const n=document.createElementNS(NS,'circle');n.setAttribute('cx',cx);n.setAttribute('cy',cy);n.setAttribute('r',nr);n.style.animationDelay=(0.65+dl)+'s';if(m)n.classList.add('m-hide');if(x)n.setAttribute('transform',`translate(${vw} 0) scale(-1 1)`);g.appendChild(n)};
-list.forEach((a,i)=>{mk(...a,0);mk(a[0],a[1]+.04,a[2],1);if(i===1||i===3){const ps=g.querySelectorAll("path"),cs2=g.querySelectorAll("circle");if(ps.length>=2)ps[ps.length-2].classList.add("em-path");if(cs2.length>=1)cs2[cs2.length-1].classList.add("em-node")}})}
+const mk=(d,dl,em,x)=>{const p=document.createElementNS(NS,'path');p.setAttribute('d',d);p.setAttribute('pathLength',1);p.setAttribute('vector-effect','non-scaling-stroke');p.style.animationDelay=(0.3+dl)+'s';if(em)p.classList.add('em-path');if(x)p.setAttribute('transform',`translate(${vw} 0) scale(-1 1)`);g.appendChild(p);
+let cx=0,cy=0,cmd=d.match(/[MHVL][^MHVL]*/g)||[];cmd.forEach(c=>{const t=c[0],v=c.slice(1).trim().split(/\s+/).map(Number);if(t=='M'||t=='L'){cx=v[0];cy=v[1]}else if(t=='H')cx=v[0];else cy=v[0]});
+const n=document.createElementNS(NS,'circle');n.setAttribute('cx',cx);n.setAttribute('cy',cy);n.setAttribute('r',nr);n.style.animationDelay=(0.65+dl)+'s';if(em)n.classList.add('em-node');if(x)n.setAttribute('transform',`translate(${vw} 0) scale(-1 1)`);g.appendChild(n)};
+list.forEach(([d,dl,em])=>{mk(d,dl,em,0);mk(d,dl+.04,em,1)})}
 buildCircuits();addEventListener("resize",buildCircuits);
 const cv=document.getElementById('p'),cx=cv.getContext('2d'),RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
 let W,H,P=[],mx=0,my=0,t0=performance.now(),raf;

@@ -49,8 +49,8 @@ function AppLayout() {
         </Routes>
       </div>
 
-      {/* Global Footer (hidden on standalone event pages) */}
-      {!isStandalone && <Footer />}
+      {/* Global Footer (hidden on main landing page and standalone event pages) */}
+      {!isStandalone && !isHome && <Footer />}
     </div>
   );
 }

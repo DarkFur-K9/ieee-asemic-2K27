@@ -33,7 +33,7 @@ export default function Hero() {
   }, []);
 
   return (
-    <section id="hero" className="relative w-full h-screen min-h-[640px] bg-[#050706] overflow-hidden">
+    <section id="hero" className="relative w-full h-[100svh] min-h-[640px] pt-[68px] sm:pt-[80px] bg-black overflow-hidden">
       <iframe
         src="/asemic-hero.html"
         title="ASEMIC 2K27 Hero"

@@ -13,19 +13,19 @@ const excomMembers = [
     photo: padmavathiPhoto
   },
   {
-    name: 'Sri Ram',
+    name: 'Sri Ram R',
     role: 'Vice Chairperson',
     org: 'IEEE Student Branch of Jeppiaar Engineering College',
     photo: sriramPhoto
   },
   {
-    name: 'Kamaleshwaran',
+    name: 'Kamaleshwaran M',
     role: 'Secretary',
     org: 'IEEE Student Branch of Jeppiaar Engineering College',
     photo: kamaleshPhoto
   },
   {
-    name: 'Suhaas',
+    name: 'Suhaas P',
     role: 'Treasurer',
     org: 'IEEE Student Branch of Jeppiaar Engineering College',
     photo: suhhasPhoto
