@@ -15,6 +15,9 @@ import TechSparkLanding from './TechSparkLanding';
 import BidsAndBitsLanding from './BidsAndBitsLanding';
 import NovatrixLanding from './NovatrixLanding';
 import VoltixLanding from './VoltixLanding';
+import SlytherinLanding from './SlytherinLanding';
+import SdgAiLanding from './SdgAiLanding';
+import StratnovaLanding from './StratnovaLanding';
 import eventDateImg from '../assets/revanta/event_date_and_time.jpg';
 import registrationFeeImg from '../assets/revanta/registration_fee.jpg';
 import prizeImg from '../assets/revanta/prize.jpg';
@@ -62,6 +65,18 @@ export default function EventDetails() {
 
   if (event?.id === 'voltix') {
     return <VoltixLanding event={event} />;
+  }
+
+  if (event?.id === 'slytherin') {
+    return <SlytherinLanding event={event} />;
+  }
+
+  if (event?.id === 'sdg-ai-innovate') {
+    return <SdgAiLanding event={event} />;
+  }
+
+  if (event?.id === 'stratnova') {
+    return <StratnovaLanding event={event} />;
   }
 
   if (!event) {

@@ -9,6 +9,9 @@ import techsparkLogo from '../assets/events/techspark.png';
 import bidsAndBitsLogo from '../assets/events/bids_and_bits.png';
 import novatrixLogo from '../assets/events/novatrix.png';
 import voltixLogo from '../assets/events/voltix.png';
+import slytherinLogo from '../assets/events/slytherin.png';
+import sdgAiLogo from '../assets/events/sdg_ai.png';
+import stratnovaLogo from '../assets/events/stratnova.png';
 import rindhyaPhoto from '../assets/techspark/rindhya.png';
 import sayuriPhoto from '../assets/techspark/sayuri.png';
 import mbaDeptLogo from '../assets/business/mba_logo.png';
@@ -603,6 +606,157 @@ export const eventsData = [
     facultyCoordinatorId: "fac-2",
     studentCoordinatorId: "stu-3",
     googleFormUrl: "https://forms.gle/1gNFs9XWZNz4MAiY7",
+    isPlaceholder: false
+  },
+  {
+    id: "slytherin",
+    name: "SLYTHERIN 27",
+    tagline: "THE PARADOX",
+    logo: slytherinLogo,
+    leadSocietyId: "wie",
+    leadSocietyName: "IEEE Women in Engineering (WIE)",
+    departmentId: "cse",
+    departmentName: "Computer Science & Engineering",
+    type: "Technical Event",
+    participationType: "Team of 2 Members (Max 20 Teams)",
+    fee: "IEEE: ₹300 | Non-IEEE: ₹400",
+    date: "20 January 2027 • 9:30 AM – 2:00 PM",
+    venue: "CSE Laboratory (Offline)",
+    shortDescription: "SLYTHERIN'27 is a technical coding competition featuring three challenging rounds: Blind Code, Code Swap, and Maze Challenge, testing programming logic, debugging, and teamwork.",
+    detailedDescription: "SLYTHERIN 27 — THE PARADOX, organized by IEEE Women in Engineering (WIE) [SB Code: 64691] in collaboration with the Department of CSE, tests programming skills, logical thinking, debugging, and teamwork across Blind Code (10 qualifiers), Code Swap (6 teams qualify), and the three-level Maze Challenge.",
+    objectives: [
+      "Code under pressure without screen visibility in Blind Code (10 min per participant).",
+      "Debug and extend a teammate's code seamlessly in Code Swap without starting from scratch.",
+      "Clear all three progressive coding levels in sequence in the Maze Challenge."
+    ],
+    rounds: [
+      {
+        roundNumber: 1,
+        title: "Round 1 – Blind Code",
+        duration: "10:00 AM – 10:40 AM",
+        description: "10 minutes per participant; 10 qualifiers. Draw numbered chits (1–10) and compete head-to-head with screens hidden. Fewest errors wins; earliest submission breaks ties."
+      },
+      {
+        roundNumber: 2,
+        title: "Round 2 – Code Swap",
+        duration: "10:40 AM – 11:30 AM",
+        description: "10 minutes total per team; 6 teams qualify. Both members participate—the second must understand, debug, and complete the existing code without starting from scratch."
+      },
+      {
+        roundNumber: 3,
+        title: "Round 3 – Maze Challenge",
+        duration: "11:30 AM – 1:00 PM",
+        description: "Three progressive coding levels completed in sequence. Switching tabs or leaving the game page is prohibited. Fastest successful completion wins."
+      }
+    ],
+    rules: [
+      "General: Teams must have 2 members (max 20 teams / 40 participants). Follow coordinator instructions; malpractice is not permitted.",
+      "Blind Code: One representative per team draws a chit (1–10) and codes for 10 minutes with screens hidden. Fewest errors wins; earliest submission breaks ties.",
+      "Code Swap: Both members participate; the second member must debug and complete the existing code—starting from scratch is not allowed.",
+      "Maze Challenge: Complete all three levels in sequence; skipping levels, switching tabs, minimizing, or leaving the game page is prohibited."
+    ],
+    evaluationCriteria: [
+      "Code correctness and accuracy",
+      "Number of errors",
+      "Time taken to complete the challenge",
+      "Logical thinking and problem-solving approach",
+      "Successful completion of all assigned tasks"
+    ],
+    prizes: "Winner: Rs. 1,000 Cash Prize",
+    facultyCoordinatorId: "fac-1",
+    studentCoordinatorId: "stu-2",
+    googleFormUrl: "",
+    isPlaceholder: false
+  },
+  {
+    id: "sdg-ai-innovate",
+    name: "SDG AI INNOVATE",
+    tagline: "The Intelligent Solution Challenge",
+    logo: sdgAiLogo,
+    leadSocietyId: "sight",
+    leadSocietyName: "IEEE SIGHT",
+    departmentId: "aids",
+    departmentName: "Artificial Intelligence & Data Science",
+    type: "Technical Event",
+    participationType: "Team of 2–3 Members (School & College)",
+    fee: "School: ₹100 | College: ₹200",
+    date: "20 January 2027 • 9:00 AM – 2:30 PM",
+    venue: "AI & DS Laboratory, Jeppiaar EduCity (Offline)",
+    shortDescription: "SDG AI INNOVATE challenges School (Junior Sparks) and College (AI Pioneers) teams through PPT presentations, Quiz Spark, prepared AI model explanations, and live jury-assigned feature additions.",
+    detailedDescription: "SDG AI INNOVATE — The Intelligent Solution Challenge, organized by IEEE SIGHT in collaboration with the Department of Artificial Intelligence & Data Science, features two dedicated tracks: School (Junior Sparks — PPT Presentation & Quiz Spark) and College (AI Pioneers — AI Model Explanation & Live Jury Feature Integration).",
+    objectives: [
+      "School (Junior Sparks): Present innovative SDG-aligned ideas via PPT and compete in two rounds of Quiz Spark.",
+      "College (AI Pioneers): Present and explain a prepared AI model in Round 1.",
+      "College Round 2: Implement live feature additions assigned by the Jury."
+    ],
+    rounds: [
+      {
+        roundNumber: 1,
+        title: "School (Junior Sparks) – PPT & Quiz Spark",
+        duration: "2 Rounds",
+        description: "PPT Presentation followed by Quiz Spark: Round 1 answers given questions, and Round 2 answers advanced questions for selected qualifiers."
+      },
+      {
+        roundNumber: 2,
+        title: "College (AI Pioneers) – AI Model & Feature Challenge",
+        duration: "2 Rounds",
+        description: "Round 1: Explanation of prepared AI model. Round 2: Add new features assigned live by the Jury."
+      }
+    ],
+    rules: [
+      "Team size: 2 to 3 members per team (offline mode at AI & DS Laboratory, Jeppiaar EduCity).",
+      "School Category (Junior Sparks): Open to school students — ₹100 registration fee per team.",
+      "College Category (AI Pioneers): Open to UG students from AI-involved departments — ₹200 registration fee per team.",
+      "Judges' decisions are final and binding."
+    ],
+    evaluationCriteria: [
+      "Innovation & SDG Alignment",
+      "Technical Depth & AI Model Understanding",
+      "Live Feature Implementation (College) / Quiz Accuracy (School)",
+      "Presentation Clarity & Teamwork"
+    ],
+    prizes: "To Be Announced",
+    facultyCoordinatorId: "fac-3",
+    studentCoordinatorId: "stu-4",
+    googleFormUrl: "",
+    isPlaceholder: false
+  },
+  {
+    id: "stratnova",
+    name: "STRATNOVA",
+    tagline: "Think. Strategize. Dominate.",
+    logo: stratnovaLogo,
+    leadSocietyId: "sight",
+    leadSocietyName: "IEEE SIGHT AG & WIE AG",
+    departmentId: "sh",
+    departmentName: "Science & Humanities",
+    type: "Technical Event",
+    participationType: "Individual / Team",
+    fee: "IEEE: ₹100 | Non-IEEE: ₹150",
+    date: "20 January 2027 • 9:00 AM – 3:00 PM",
+    venue: "Jeppiaar EduCity (Offline)",
+    shortDescription: "An arena of strategic thinking, innovative ideas, and smart decision-making. Challenge your limits, showcase your skills, and turn your strategies into success.",
+    detailedDescription: "STRATNOVA — Think. Strategize. Dominate., organized by IEEE SIGHT AG & WIE AG in association with the Department of Science & Humanities, challenges participants across strategic thinking and planning, innovative ideas and creativity, problem-solving and decision-making, and effective strategy execution.",
+    objectives: [
+      "Strategic thinking and planning under real-world scenarios.",
+      "Innovative ideas, creativity, and smart decision-making.",
+      "Effective presentation and strategy execution before the jury."
+    ],
+    rounds: [],
+    rules: [],
+    evaluationCriteria: [],
+    prizes: "To Be Announced",
+    juryMembers: [
+      {
+        name: "Elanchezhiyan Ragavan",
+        designation: "Startup Consultant",
+        organization: "SocialZog",
+        expertise: "Startup Consulting, Digital Marketing, Business Strategy & Startup Problem-Solving"
+      }
+    ],
+    facultyCoordinatorId: "fac-2",
+    studentCoordinatorId: "stu-4",
+    googleFormUrl: "",
     isPlaceholder: false
   }
 ];

@@ -1,0 +1,75 @@
+1. SOCIETY & COLLABORATING DEPARTMENT
+Lead IEEE Society Name: ___WOMEN IN ENGINEERING (WIE) 
+IEEE Student Branch / Chapter Code:  _____64691____________________________________
+Collaborating Academic Department(s):  CSE                                           
+Society Logo Attached (PNG):  [ ✓ ] Yes  [ ] No  (Filename: ____163962.png____________)
+Department Logo Attached (PNG):  [ ✓ ] Yes  [ ] No  (Filename: ___163966.png________________)
+2. EVENT BASIC INFORMATION
+Official Event Name:  _____SLYTHERIN 27______________________________________________
+Event Tagline (Short):_____THE PARADOX_______________________________________________
+Event Date:  _____________20 JANUARY 2027__________________________________
+Event Start & End Time (IST):  ____9.30 AM. to 2.00 pm ____________________________________________
+Event Mode:  [✓ ] Offline   [ ] Online   [ ] Hybrid
+Exact Venue / Lab / Hall Name:  ______CSE LABORATORY ________________________________________
+3. REGISTRATION, ELIGIBILITY & PRIZES
+Registration Fee: IEEE Members: ₹300 per team
+                             Non-IEEE Members: ₹400 per team
+Participation Type:  [ ] Individual   [ ✓ ] Team (Min: ___ Max: 2)
+Maximum Team Limit (if any):   20 teams (40 participants)
+Eligibility Criteria (UG/PG/Departments):  Open to all Students 
+Registration Deadline:  18 January 2027
+Unique Google Form Registration URL:  ________In Process__________________________________
+Cash Prizes:  Winner: Rs.1000  | Runner-up: ____________
+4. EVENT OVERVIEW & KEY POINTS
+Short Description (2-3 lines for Event Card):  SLYTHERIN'27 is a technical coding competition featuring three challenging rounds: Blind Code, Code Swap, and Maze Challenge. The event tests participants' programming skills, logical thinking, debugging, teamwork, and problem-solving abilities.
+Detailed Description (for Event Page): 
+1.Blind Code – 10 minutes per participant; 10 qualifiers.
+2.Code Swap – 10 minutes total per team; 6 teams qualify.
+3.Maze Challenge – Three progressive coding levels; fastest successful completion wins.
+
+
+5. EVENT AGENDA / SCHEDULE & ROUNDS
+9:30–9:45 AM Registration
+9:45–10:00 AM Welcome & Introduction
+10:00–10:40 AM Blind Code
+10:40–11:30 AM Code Swap
+11:30 AM–1:00 PM Maze Challenge
+1:00–1:30 PM Evaluation & Results
+1:30–2:00 PM Valedictory & Prize Distribution
+6. RULES & REGULATIONS
+GENERAL RULES: Teams must have two members. Participants must follow coordinator instructions; malpractice or unfair assistance is not permitted.
+
+BLIND CODE: One representative per team participates. Participants draw numbered chits (1-10, each number appearing twice) and compete against the participant with the same number. Both receive the same question: screens remain hidden. Time limit is 10 minutes. Fewest errors wins; earliest submission breaks
+
+CODE SWAP: Bot pers participate. The first participant minutes; the second ge erstand, debug and complete the existing code. Starting from scratch is not allowed. Evaluation is based on correctness and errors;
+
+Shortest completion time break
+
+MAZE CHALLENGE: Complete all three levels in sequence; skipping levels is not allowed. Switching tabs, minimizing or leaving the game page is prohibited. Participants must work independently. The fastest successful completion wins.
+
+7. JUDGING CRITERIA 
+Code correctness and accuracy.
+Number of errors.
+Time taken to complete the challenge.
+Logical thinking and problem-solving approach.
+Successful completion of all assigned tasks.
+8. JURY MEMBERS (IF CONFIRMED)
+Jury 1 - Name, Designation, Dept, Institution, Expertise, Years of Exp: 
+To be Confirmed (TBC)
+Jury 2 - Name, Designation, Dept, Institution, Expertise, Years of Exp: 
+To be Confirmed (TBC)
+Jury 3 - Name, Designation, Dept, Institution, Expertise, Years of Exp:
+To be Confirmed (TBC)
+9. EVENT LEADERSHIP & COORDINATORS
+Faculty Coordinator: 
+ (To Be Confirmed) | Phone: ____________ | Email: _____________________
+Student Event Lead: Name: Kavipriya J – Secretary, IEEE WIE | Phone: 8608604410| 
+Email: rpriya.7503@gmail.com 
+Student Event Co-Lead: Name: ___________________ | Phone: ____________ | Email: _____________________
+10. REQUIRED MEDIA & ASSETS CHECKLIST
+[ ✓ ] Event Logo (PNG/JPEG, high resolution)
+[ ✓ ] Event Poster (PNG/JPEG)
+[ ✓ ] Society Logo & Department Logo (PNG)
+[ ] Student Event Lead & Co-Lead Photographs (PNG/JPEG)
+[ ] Jury Member Photographs (if confirmed)
+[ ] Department / Lab Photographs (for Collaboration Partner slideshow)

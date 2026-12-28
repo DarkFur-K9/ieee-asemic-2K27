@@ -1,0 +1,53 @@
+1. SOCIETY & COLLABORATING DEPARTMENT
+Lead IEEE Society Name:  _SIGHT AFFINITY ___________________________________________________________
+IEEE Student Branch / Chapter Code:  ____________________________________________________________
+Collaborating Academic Department(s):  
+ARTIFICIAL INTELLIGENCE AND DATA SCIENCE DEPARTMENT _________________________________________________________
+Society Logo Attached (PNG):  [ ] Yes  [ ] No  (Filename: ___________________)
+Department Logo Attached (PNG):  [ ] Yes  [ ] No  (Filename: ___________________)
+2. EVENT BASIC INFORMATION
+Official Event Name:  SDG AI INNOVATE ____________________________________________________________
+Event Tagline (Short): The Integellence solution challenge  ____________________________________________________________
+Event Date:  _20-01-2027___________________________________________________________
+Event Start & End Time (IST):  _9:30Am to 2:00 Pm
+___________________________________________________________
+Event Mode:  [✅ ] Offline   [ ] Online   [ ] Hybrid
+Exact Venue / Lab / Hall Name:  _Jeppiar Educity,AIDS labatory __________________________________________________________
+3. REGISTRATION, ELIGIBILITY & PRIZES
+Registration Fee:  Rs. School -100 , College -200___________________
+Participation Type:  [ ] Individual   [✅ ] Team (Min: 2___ Max: _3__)
+Maximum Team Limit (if any):   3 person per team___________________________________________________
+Eligibility Criteria (UG/PG/Departments):  _UG - AI involved departments___________________________________________________
+Registration Deadline:  ____________________________________________________________
+Unique Google Form Registration URL:  ____________________________________________________________
+Cash Prizes:  Winner: Rs. ____________   |   Runner-up: Rs. ____________
+4. EVENT OVERVIEW & KEY POINTS
+Short Description (2-3 lines for Event Card):  _School - PPT Presentation and Quiz  college- AI model and adding for some features ____________________________________________________________
+Detailed Description (for Event Page):  ____________________________________________________________
+1. __School - PPT Presentation 
+____Qiuz spark 
+round 1 - answer the given questions
+round 2- answer the given questions ( selected from round 1)____________________________________________________
+2. ___College 
+Round 1- Explaination of  prepared AI model
+Round 2- Add the features which are given by Jury_______________________________________________________
+3. __________________________________________________________
+4. __________________________________________________________
+5. EVENT AGENDA / SCHEDULE & ROUNDS
+6. RULES & REGULATIONS
+7. JUDGING CRITERIA 
+8. JURY MEMBERS (IF CONFIRMED)
+Jury 1 - Name, Designation, Dept, Institution, Expertise, Years of Exp: ____________________________________
+Jury 2 - Name, Designation, Dept, Institution, Expertise, Years of Exp: ____________________________________
+Jury 3 - Name, Designation, Dept, Institution, Expertise, Years of Exp: ____________________________________
+9. EVENT LEADERSHIP & COORDINATORS
+Faculty Coordinator: Name: ___________________ | Dept: ___________ | Phone: ____________ | Email: _____________________
+Student Event Lead: Name: ___Saadhana MK________________ | Phone: _7339310905___________ | Email: _mksaadhana01@gmail.com____________________
+Student Event Co-Lead: Name:  _________________ | Phone: ____________ | Email: _____________________
+10. REQUIRED MEDIA & ASSETS CHECKLIST
+[ ] Event Logo (PNG/JPEG, high resolution)
+[ ] Event Poster (PNG/JPEG)
+[ ] Society Logo & Department Logo (PNG)
+[ ] Student Event Lead & Co-Lead Photographs (PNG/JPEG)
+[ ] Jury Member Photographs (if confirmed)
+[ ] Department / Lab Photographs (for Collaboration Partner slideshow)

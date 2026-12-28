@@ -28,13 +28,15 @@ export default function EventsGrid() {
 
         {/* Unified Technical Events Grid (3-4 desktop, 2-3 laptop, 2 tablet, 1 mobile) */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 sm:gap-8">
-          {eventsData.map((event) => (
-            <EventCard
-              key={event.id}
-              event={event}
-              onQuickView={(evt) => setSelectedEvent(evt)}
-            />
-          ))}
+          {[...eventsData]
+            .sort((a, b) => a.name.localeCompare(b.name))
+            .map((event) => (
+              <EventCard
+                key={event.id}
+                event={event}
+                onQuickView={(evt) => setSelectedEvent(evt)}
+              />
+            ))}
         </div>
 
         {/* Event Quick View Modal */}

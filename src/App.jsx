@@ -28,7 +28,10 @@ function AppLayout() {
     pathname === '/events/techspark' ||
     pathname === '/events/bids-and-bits' ||
     pathname === '/events/novatrix' ||
-    pathname === '/events/voltix';
+    pathname === '/events/voltix' ||
+    pathname === '/events/slytherin' ||
+    pathname === '/events/sdg-ai-innovate' ||
+    pathname === '/events/stratnova';
   const isHome = pathname === '/';
 
   return (

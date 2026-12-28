@@ -3,18 +3,18 @@ import { Menu, X, Award } from 'lucide-react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { symposiumData } from '../../data/symposium';
 import asemicShortLogo from '../../assets/asemic_short_logo.png';
-import jecLogo from '../../assets/revanta/01_jec_logo.png';
+import jecLogoWhite from '../../assets/home/jec_logo_white.png';
 import ieeeLogo from '../../assets/revanta/02_ieee_logo.png';
-import sacLogo from '../../assets/revanta/05_sac_logo.png';
-import ieeeSbJecLogo from '../../assets/revanta/06_ieee_sb_jec_logo.png';
+import sacLogoWhite from '../../assets/home/sac_logo_white.png';
+import ieeeSbJecWhite from '../../assets/home/ieee_sb_jec_white.png';
 import educityLogo from '../../assets/revanta/07_educity_logo.png';
 
 const homeNavbarLogos = [
-  { src: jecLogo, alt: 'Jeppiaar Engineering College' },
+  { src: jecLogoWhite, alt: 'Jeppiaar Engineering College' },
   { src: ieeeLogo, alt: 'IEEE' },
   { src: asemicShortLogo, alt: 'ASEMIC 2K27' },
-  { src: sacLogo, alt: 'IEEE SAC' },
-  { src: ieeeSbJecLogo, alt: 'IEEE SB JEC' },
+  { src: sacLogoWhite, alt: 'IEEE SAC' },
+  { src: ieeeSbJecWhite, alt: 'IEEE SB JEC' },
   { src: educityLogo, alt: 'Jeppiaar Educity' }
 ];
 
