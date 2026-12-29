@@ -52,10 +52,10 @@ import judgingCriteriaImg from '../assets/revanta/judging_criteria.jpg';
 const heroPartnerLogos = [
   { src: jecLogo, alt: 'Jeppiaar Engineering College' },
   { src: ieeeLogo, alt: 'IEEE' },
-  { src: mbaLogo, alt: 'Department of MBA' },
-  { src: embsSocietyLogo, alt: 'IEEE EMBS' },
-  { src: photonicLogo, alt: 'IEEE Photonics Society' },
   { src: sacLogo, alt: 'IEEE SAC' },
+  { src: photonicLogo, alt: 'IEEE Photonics Society' },
+  { src: embsSocietyLogo, alt: 'IEEE EMBS' },
+  { src: mbaLogo, alt: 'Department of MBA' },
   { src: ieeeSbJecLogo, alt: 'IEEE SB JEC' },
   { src: educityLogo, alt: 'Jeppiaar Educity' }
 ];
@@ -758,7 +758,8 @@ export default function BusinessLanding({ event }) {
             <div className="p-6 rounded-xl bg-white border border-[#C5A66A]/60 shadow-sm flex flex-col items-center">
               <Medal className="w-9 h-9 text-[#C5A66A] mb-2" />
               <h3 className="text-xl font-serif font-bold text-[#2E1065]">Winner</h3>
-              <p className="text-xs text-slate-500 mt-1">Medal of Excellence</p>
+              <p className="text-lg font-bold text-[#6D28D9] mt-1">₹1,000 Cash Prize</p>
+              <p className="text-xs text-slate-500 mt-0.5">Medal of Excellence</p>
             </div>
             <div className="p-6 rounded-xl bg-white border border-slate-200 shadow-sm flex flex-col items-center">
               <Award className="w-9 h-9 text-[#6D28D9] mb-2" />
@@ -766,8 +767,8 @@ export default function BusinessLanding({ event }) {
               <p className="text-xs text-slate-500 mt-1">Medal of Merit</p>
             </div>
           </div>
-          <p className="inline-block px-4 py-1 rounded-full bg-white border border-slate-200 text-xs font-semibold text-[#2E1065]">
-            Medals for winners. No cash prizes.
+          <p className="inline-block px-4 py-1 rounded-full bg-white border border-[#C5A66A]/50 text-xs font-semibold text-[#2E1065]">
+            Winner receives ₹1,000 cash prize &amp; medal. Medals for runner-up.
           </p>
         </div>
       </section>

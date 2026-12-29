@@ -115,7 +115,7 @@ export const eventsData = [
     deadline: "17 January 2027",
     maxTeams: null,
     eligibility: "MBA students only",
-    prizes: "Medals for winners (No cash prizes)",
+    prizes: "Winner: Rs. 1,000 Cash Prize + Medal | Runner-up: Medal",
     shortDescription: "BUSINESS is an interactive business and management challenge in two rounds. Teams first pitch and sell a product to the judges, then solve a real-world business case in a boardroom-style presentation, each member leading a role.",
     detailedDescription: "BUSINESS, organised independently by IEEE SB JEC [SB Code: 64691] in collaboration with the Department of Master of Business Administration (MBA) as part of ASEMIC 2K27, is a one-day challenge that tests selling skills, strategic thinking, and leadership. In Round 1 (Sell It) every team is given a product and must convince the judges, who visit each team, to buy it. In Round 2 (Boardroom Challenge) teams get a case study of a company facing a problem with a fixed budget, discuss for 15 minutes, and present their solution to the judges with each member speaking from a leadership role such as CEO, CFO, or Marketing Head.",
     objectives: [
