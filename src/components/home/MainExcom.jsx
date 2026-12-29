@@ -4,6 +4,7 @@ import padmavathiPhoto from '../../assets/guests/padmavathi.png';
 import kamaleshPhoto from '../../assets/guests/kamalesh.png';
 import suhhasPhoto from '../../assets/guests/suhhas.png';
 import jagaPhoto from '../../assets/home/jaga.png';
+import karthiPhoto from '../../assets/home/karthi.png';
 
 const excomMembers = [
   {
@@ -24,7 +25,7 @@ const committeeMembers = [
   {
     name: 'Karthikeyan',
     role: 'Designing Committee',
-    initials: 'K'
+    photo: karthiPhoto
   },
   {
     name: 'Suhaas P',
