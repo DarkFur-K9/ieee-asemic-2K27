@@ -22,6 +22,7 @@ import {
 import asemicShortLogo from '../assets/asemic_short_logo.png';
 import slytherinLogo from '../assets/events/slytherin.png';
 import priyaImg from '../assets/slytherin/priya.png';
+import shaliniImg from '../assets/slytherin/shalini.png';
 import cseLogo from '../assets/slytherin/cse_logo.png';
 import wieWhiteLogo from '../assets/slytherin/wie_white.png';
 import jecLogoWhite from '../assets/home/jec_logo_white.png';
@@ -495,7 +496,7 @@ export default function SlytherinLanding({ event }) {
                 </span>
                 <h2 className="text-xl font-bold text-white flex items-center gap-1.5" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>
                   <Award className="w-5 h-5 text-[#4ADE80]" />
-                  <span>Winner Cash Prize</span>
+                  <span>Winner Cash Prize &amp; Internship</span>
                 </h2>
                 <p className="text-xs text-[#CBD5E1] mt-0.5">Awarded to the top-performing team of SLYTHERIN 27</p>
               </div>
@@ -504,26 +505,47 @@ export default function SlytherinLanding({ event }) {
             <div className="px-5 py-2.5 rounded-xl bg-[#030504] border border-[#16A34A]/75 text-center shrink-0">
               <span className="block text-[9px] font-bold uppercase tracking-widest text-[#4ADE80]">Winner</span>
               <span className="text-2xl font-extrabold text-white">₹1,000</span>
+              <span className="block text-xs font-bold text-[#4ADE80] mt-0.5">+ Internship</span>
             </div>
           </div>
         </div>
       </section>
 
-      {/* 6. JURY — TO BE CONFIRMED */}
-      <section id="sl-jury" className="py-10 bg-[#060A07] border-b border-[#15803D]/40">
-        <div className="max-w-lg mx-auto px-4 sm:px-6 text-center">
-          <span className="text-[10px] font-bold tracking-[0.22em] uppercase text-[#4ADE80]">
-            Evaluation Panel
-          </span>
-          <h2 className="text-2xl font-bold text-white mt-0.5 mb-5" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>
-            Meet the Jury
-          </h2>
-          <div className="rounded-xl bg-[#030504] border border-[#16A34A]/65 p-6 flex flex-col items-center gap-2">
-            <UserCheck className="w-8 h-8 text-[#4ADE80]" />
-            <span className="text-lg font-bold tracking-wider uppercase text-[#E2E8F0]">
-              To Be Confirmed
+      {/* 6. JURY — CONFIRMED INDUSTRY EXPERT */}
+      <section id="sl-jury" className="py-12 bg-[#060A07] border-b border-[#15803D]/40">
+        <div className="max-w-2xl mx-auto px-4 sm:px-6">
+          <div className="text-center mb-7">
+            <span className="text-[10px] font-bold tracking-[0.22em] uppercase text-[#4ADE80]">
+              Evaluation Panel
             </span>
-            <p className="text-xs text-[#CBD5E1]">Jury member details will be announced shortly.</p>
+            <h2 className="text-2xl sm:text-3xl font-bold text-white mt-0.5" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>
+              Meet the Jury
+            </h2>
+          </div>
+
+          <div className="relative overflow-hidden rounded-2xl bg-[#030504] border-2 border-[#16A34A]/75 p-6 sm:p-7 shadow-[0_0_28px_rgba(14,107,56,0.2)] flex flex-col sm:flex-row items-center gap-6">
+            <div className="absolute top-0 left-0 right-0 h-[3px] bg-gradient-to-r from-[#0A4F2A] via-[#22C55E] to-[#CBD5E1]" />
+            <div className="w-32 h-32 sm:w-36 sm:h-36 rounded-2xl bg-[#07150C] border-2 border-[#CBD5E1]/60 overflow-hidden shrink-0 shadow-md">
+              <img
+                src={shaliniImg}
+                alt="Shalini B"
+                className="w-full h-full object-cover object-top"
+              />
+            </div>
+            <div className="flex-1 text-center sm:text-left space-y-2">
+              <span className="inline-block text-[10px] font-bold uppercase tracking-[0.2em] px-3 py-0.5 rounded-full bg-[#0E6B38] text-white border border-[#4ADE80]/60">
+                Industry Jury
+              </span>
+              <h3
+                className="text-xl sm:text-2xl font-bold text-white tracking-tight"
+                style={{ fontFamily: "'Space Grotesk', sans-serif" }}
+              >
+                Shalini B
+              </h3>
+              <p className="text-sm font-semibold text-[#4ADE80] leading-relaxed">
+                Founder &amp; CEO @ Tech Spark Academy | Co-Founder &amp; COO @ Zentavix Private Limited
+              </p>
+            </div>
           </div>
         </div>
       </section>

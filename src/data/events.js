@@ -676,7 +676,13 @@ export const eventsData = [
       "Logical thinking and problem-solving approach",
       "Successful completion of all assigned tasks"
     ],
-    prizes: "Winner: Rs. 1,000 Cash Prize",
+    juryMembers: [
+      {
+        name: "Shalini B",
+        designation: "Founder & CEO @ Tech Spark Academy | Co-Founder & COO @ Zentavix Private Limited"
+      }
+    ],
+    prizes: "Winner: Rs. 1,000 + Internship",
     facultyCoordinatorId: "fac-1",
     studentCoordinatorId: "stu-2",
     googleFormUrl: "",
