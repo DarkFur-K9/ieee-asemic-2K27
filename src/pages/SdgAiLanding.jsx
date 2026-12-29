@@ -58,9 +58,21 @@ const societyLogos = [
 const navLinks = [
   { name: 'Home', href: '#sdg-hero' },
   { name: 'Categories', href: '#sdg-tracks' },
+  { name: 'Agenda', href: '#sdg-agenda' },
   { name: 'Rules', href: '#sdg-rules' },
   { name: 'Jury', href: '#sdg-jury' },
   { name: 'Contact', href: '#sdg-contact' }
+];
+
+const agendaItems = [
+  { time: '8:00 AM – 8:30 AM', title: 'Registration', highlight: false },
+  { time: '8:30 AM – 9:30 AM', title: 'Inauguration', highlight: false },
+  { time: '9:30 AM – 10:15 AM', title: 'Evaluation (College & School – Round 1)', highlight: true },
+  { time: '10:15 AM – 10:30 AM', title: 'Tea Break', highlight: false },
+  { time: '10:30 AM – 12:45 PM', title: 'School PPT Presentation', highlight: true },
+  { time: '12:45 PM – 1:30 PM', title: 'Lunch Break', highlight: false },
+  { time: '1:30 PM – 2:00 PM', title: 'Re-evaluation (School – Round 2)', highlight: true },
+  { time: '2:00 PM – 3:00 PM', title: 'Prize Distribution & Valedictory', highlight: true }
 ];
 
 const coordinators = [
@@ -409,8 +421,78 @@ export default function SdgAiLanding({ event }) {
         </div>
       </section>
 
+      {/* 3.5 EVENT AGENDA — VERTICAL TIMELINE REDESIGN */}
+      <section id="sdg-agenda" className="py-14 bg-[#F5F0FF] border-b border-[#C59B38]/40 relative overflow-hidden">
+        <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+          <div className="text-center mb-10">
+            <span className="inline-block px-4 py-1 rounded-full bg-[#1E1B4B] text-[#FFD76A] border border-[#DDAF32]/75 text-[10px] font-bold tracking-[0.22em] uppercase">
+              20 January 2027 • Day Flow
+            </span>
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#1E1B4B] mt-2.5" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>
+              Event Agenda
+            </h2>
+            <div className="w-14 h-1 rounded-full bg-gradient-to-r from-[#1E1B4B] via-[#DDAF32] to-[#7C3AED] mx-auto mt-3" />
+          </div>
+
+          <div className="relative pl-6 sm:pl-8">
+            {/* Vertical Timeline Spine */}
+            <div className="absolute left-[11px] sm:left-[15px] top-2 bottom-2 w-[3px] rounded-full bg-gradient-to-b from-[#1E1B4B] via-[#DDAF32] to-[#7C3AED]" />
+
+            <div className="space-y-4">
+              {agendaItems.map((item, idx) => (
+                <div key={item.time} className="relative flex items-start gap-4">
+                  {/* Timeline Node */}
+                  <div
+                    className={`absolute -left-6 sm:-left-8 top-4 w-6 h-6 sm:w-8 sm:h-8 rounded-full flex items-center justify-center border-2 text-[10px] sm:text-xs font-extrabold shadow-sm ${
+                      item.highlight
+                        ? 'bg-[#1E1B4B] text-[#FFD76A] border-[#DDAF32]'
+                        : 'bg-white text-[#6D28D9] border-[#A78BFA]'
+                    }`}
+                  >
+                    {idx + 1}
+                  </div>
+
+                  {/* Milestone Card */}
+                  <div
+                    className={`w-full rounded-2xl p-4 sm:p-5 border-2 transition-transform hover:-translate-y-0.5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 shadow-xs ${
+                      item.highlight
+                        ? 'bg-white border-[#C59B38]/80 shadow-md'
+                        : 'bg-white/80 border-[#DDD6FE]'
+                    }`}
+                  >
+                    <div className="flex items-center gap-2.5 flex-wrap">
+                      <span
+                        className={`px-3 py-1 rounded-full text-[11px] font-mono font-bold shrink-0 ${
+                          item.highlight
+                            ? 'bg-[#1E1B4B] text-[#FFD76A] border border-[#DDAF32]/70'
+                            : 'bg-[#EDE9FE] text-[#4C1D95] border border-[#C4B5FD]'
+                        }`}
+                      >
+                        {item.time}
+                      </span>
+                      <span className="text-[10px] font-bold uppercase tracking-widest text-[#9A6B13]">
+                        {item.highlight ? 'Key Session' : 'Schedule'}
+                      </span>
+                    </div>
+
+                    <h3
+                      className={`text-sm sm:text-base font-bold sm:text-right ${
+                        item.highlight ? 'text-[#1E1B4B]' : 'text-[#312E81]'
+                      }`}
+                      style={{ fontFamily: "'Space Grotesk', sans-serif" }}
+                    >
+                      {item.title}
+                    </h3>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* 4. RULES & JUDGING CRITERIA */}
-      <section id="sdg-rules" className="py-12 bg-[#F5F0FF] border-b border-[#C59B38]/40">
+      <section id="sdg-rules" className="py-12 bg-white border-b border-[#C59B38]/40">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-6">
           <div className="lg:col-span-7 rounded-2xl bg-white border-2 border-[#C59B38]/75 p-6 shadow-xs">
             <span className="text-[10px] font-bold tracking-[0.2em] uppercase text-[#9A6B13]">Guidelines</span>

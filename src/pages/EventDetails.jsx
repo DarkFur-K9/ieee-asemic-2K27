@@ -18,6 +18,7 @@ import VoltixLanding from './VoltixLanding';
 import SlytherinLanding from './SlytherinLanding';
 import SdgAiLanding from './SdgAiLanding';
 import StratnovaLanding from './StratnovaLanding';
+import PitchOnLanding from './PitchOnLanding';
 import eventDateImg from '../assets/revanta/event_date_and_time.jpg';
 import registrationFeeImg from '../assets/revanta/registration_fee.jpg';
 import prizeImg from '../assets/revanta/prize.jpg';
@@ -77,6 +78,10 @@ export default function EventDetails() {
 
   if (event?.id === 'stratnova') {
     return <StratnovaLanding event={event} />;
+  }
+
+  if (event?.id === 'pitch-on') {
+    return <PitchOnLanding event={event} />;
   }
 
   if (!event) {

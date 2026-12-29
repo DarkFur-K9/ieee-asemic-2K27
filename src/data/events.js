@@ -12,6 +12,7 @@ import voltixLogo from '../assets/events/voltix.png';
 import slytherinLogo from '../assets/events/slytherin.png';
 import sdgAiLogo from '../assets/events/sdg_ai.png';
 import stratnovaLogo from '../assets/events/stratnova.png';
+import pitchOnLogo from '../assets/events/pitch_on.jpg';
 import rindhyaPhoto from '../assets/techspark/rindhya.png';
 import sayuriPhoto from '../assets/techspark/sayuri.png';
 import mbaDeptLogo from '../assets/business/mba_logo.png';
@@ -547,7 +548,7 @@ export const eventsData = [
     prizes: "Winner: Rs. 1,000 Cash Prize",
     facultyCoordinatorId: "fac-4",
     studentCoordinatorId: "stu-1",
-    googleFormUrl: "",
+    googleFormUrl: "https://forms.gle/uLyZEJQ9SX93SgBb8",
     isPlaceholder: false
   },
   {
@@ -769,6 +770,61 @@ export const eventsData = [
     ],
     facultyCoordinatorId: "fac-2",
     studentCoordinatorId: "stu-4",
+    googleFormUrl: "",
+    isPlaceholder: false
+  },
+  {
+    id: "pitch-on",
+    name: "PITCH-On'27",
+    tagline: "Innovate • Pitch • Defend",
+    logo: pitchOnLogo,
+    leadSocietyId: "sps",
+    leadSocietyName: "IEEE SPS & IEEE PES",
+    departmentId: "mech",
+    departmentName: "Mechanical Engineering",
+    type: "Technical Event",
+    participationType: "Solo or Teams up to 4 Members",
+    fee: "IEEE: ₹100 / head | Non-IEEE: ₹150 / head",
+    date: "20 January 2027 • 9:00 AM – 2:00 PM",
+    venue: "Jeppiaar EduCity (Offline)",
+    shortDescription: "PITCH-On'27 is a hackathon event inviting all engineering disciplines to present authentic innovations in a 7-minute pitch (PoC carries 30% weightage) followed by a 3-minute Jury Q&A.",
+    detailedDescription: "PITCH-On'27 — THE HACKATHON, organized in association with the Department of Mechanical Engineering and in collaboration with IEEE SPS and IEEE PES, gives engineering innovators a competitive stage to pitch authentic ideas with optional PoC/prototypes and defend their research before an expert jury panel.",
+    objectives: [
+      "Provide upcoming engineering graduates a stage to test innovative ideas and receive valuable feedback.",
+      "Build a competitive learning environment to sharpen core engineering, presentation, and defense skills."
+    ],
+    rounds: [
+      {
+        roundNumber: 1,
+        title: "Round 1: Pitch",
+        duration: "7 Minutes",
+        description: "Present your idea with a PPT. Optional PoC / Prototypes are welcome and carry a 30% weightage advantage. Judged on technical & economic feasibility, novelty, reliability, fitness of purpose, confidence, clarity, and coordination."
+      },
+      {
+        roundNumber: 2,
+        title: "Round 2: Jury Q&A",
+        duration: "3 Minutes",
+        description: "Defend your idea before an expert panel of judges and demonstrate the depth of your research."
+      }
+    ],
+    rules: [
+      "Time limits (7 min Pitch + 3 min Q&A) must be adhered to with no compromise.",
+      "Individual & Team participation (up to 4 members) is allowed.",
+      "Use of external templates is strictly prohibited.",
+      "Files must be submitted in the institute’s standard format (template), 2 days prior to the event for screening.",
+      "A strict formal dress code is expected to be followed.",
+      "Jury decision will be final."
+    ],
+    evaluationCriteria: [
+      "PoC / Prototype Advantage (30% weightage in Round 1)",
+      "Technical & Economic Feasibility",
+      "Novelty, Reliability & Fitness of Purpose",
+      "Stage Confidence, Clarity & Team Coordination",
+      "Depth of Knowledge & Research (Jury Q&A)"
+    ],
+    prizes: "Cash Prize: Rs. 1,000",
+    facultyCoordinatorId: "fac-4",
+    studentCoordinatorId: "stu-1",
     googleFormUrl: "",
     isPlaceholder: false
   }

@@ -31,7 +31,8 @@ function AppLayout() {
     pathname === '/events/voltix' ||
     pathname === '/events/slytherin' ||
     pathname === '/events/sdg-ai-innovate' ||
-    pathname === '/events/stratnova';
+    pathname === '/events/stratnova' ||
+    pathname === '/events/pitch-on';
   const isHome = pathname === '/';
 
   return (

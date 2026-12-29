@@ -1,6 +1,5 @@
 import React from 'react';
 import Hero from '../components/home/Hero';
-import SponsorsMarquee from '../components/home/SponsorsMarquee';
 import EventsGrid from '../components/home/EventsGrid';
 import Guests from '../components/home/Guests';
 import MainExcom from '../components/home/MainExcom';
@@ -17,10 +16,7 @@ export default function Home() {
       {/* 1. HOME: Cinematic Hero with Countdown & Details */}
       <Hero />
 
-      {/* 2. SPONSORS: Industry & Technology Partners */}
-      <SponsorsMarquee />
-
-      {/* 3. EVENTS: All Technical Events Grid with Quick Preview Modals */}
+      {/* 2. EVENTS: All Technical Events Grid with Quick Preview Modals */}
       <EventsGrid />
 
       {/* 4. GUEST OF HONOR: Keynote Speakers & Plenary Assembly */}

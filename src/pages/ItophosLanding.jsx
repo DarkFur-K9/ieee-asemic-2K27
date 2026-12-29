@@ -31,6 +31,7 @@ import spsLogo from '../assets/revanta/societies/sps_logo.png';
 import wieLogo from '../assets/revanta/societies/wie_logo.png';
 import itophosLogo from '../assets/events/itophos.png';
 import itLogo from '../assets/itophos/it_logo.png';
+import saravananImg from '../assets/itophos/saravanan.jpg';
 import asemicShortLogo from '../assets/asemic_short_logo.png';
 import eventDateImg from '../assets/revanta/event_date_and_time.jpg';
 import registrationFeeImg from '../assets/revanta/registration_fee.jpg';
@@ -614,31 +615,46 @@ export default function ItophosLanding({ event }) {
         </div>
       </section>
 
-      {/* 7. JURY — REVEALING SOON */}
+      {/* 7. JURY — INDUSTRY EXPERT */}
       <section id="ito-jury" className="py-12 bg-white border-b border-[#CBE2FF]">
-        <div className="max-w-xl mx-auto px-4 sm:px-6 text-center">
-          <span className="text-[11px] font-bold tracking-[0.22em] uppercase text-[#1D6FE0]">
-            Industry Jury
-          </span>
-          <h2
-            className="text-2xl sm:text-3xl font-bold text-[#0A2540] mt-1 mb-6"
-            style={{ fontFamily: "'Space Grotesk', sans-serif" }}
-          >
-            Meet the Jury
-          </h2>
-          <div className="rounded-2xl bg-gradient-to-br from-[#0A2540] to-[#0D5AC4] border-2 border-[#64A8FF] p-8 shadow-lg text-white flex flex-col items-center gap-3">
-            <div className="w-16 h-16 rounded-full bg-white/15 border border-[#99C8FF]/50 flex items-center justify-center">
-              <UserCheck className="w-8 h-8 text-[#CBE2FF]" />
-            </div>
-            <span
-              className="text-xl sm:text-2xl font-bold tracking-wider uppercase"
+        <div className="max-w-2xl mx-auto px-4 sm:px-6">
+          <div className="text-center mb-7">
+            <span className="text-[11px] font-bold tracking-[0.22em] uppercase text-[#1D6FE0]">
+              Industry Jury
+            </span>
+            <h2
+              className="text-2xl sm:text-3xl font-bold text-[#0A2540] mt-1"
               style={{ fontFamily: "'Space Grotesk', sans-serif" }}
             >
-              Revealing Soon
-            </span>
-            <p className="text-xs sm:text-sm text-[#CBE2FF] max-w-sm">
-              Distinguished jury panel details will be announced shortly. Stay tuned!
-            </p>
+              Meet the Jury
+            </h2>
+          </div>
+
+          <div className="relative overflow-hidden rounded-2xl bg-gradient-to-br from-[#0A2540] to-[#0D5AC4] border-2 border-[#64A8FF] p-6 sm:p-7 shadow-lg text-white flex flex-col sm:flex-row items-center gap-6">
+            <div className="w-32 h-32 sm:w-36 sm:h-36 rounded-2xl bg-white/10 border-2 border-[#99C8FF]/80 overflow-hidden shrink-0 shadow-md">
+              <img
+                src={saravananImg}
+                alt="Mr. Saravanan Gajendran BE"
+                className="w-full h-full object-cover object-top"
+              />
+            </div>
+            <div className="flex-1 text-center sm:text-left space-y-2">
+              <span className="inline-block text-[10px] font-bold uppercase tracking-[0.2em] px-3 py-0.5 rounded-full bg-white/15 text-[#CBE2FF] border border-[#99C8FF]/50">
+                Industry Jury
+              </span>
+              <h3
+                className="text-xl sm:text-2xl font-bold text-white tracking-tight"
+                style={{ fontFamily: "'Space Grotesk', sans-serif" }}
+              >
+                Mr. Saravanan Gajendran BE
+              </h3>
+              <p className="text-sm font-semibold text-[#CBE2FF]">
+                Founder &amp; CEO – Kytechservices.com
+              </p>
+              <p className="text-xs sm:text-sm text-blue-100/90 leading-relaxed">
+                Startup Member – CII Chennai, TiE Chennai Member, CIIC Member, Startup &amp; First Generation Entrepreneur.
+              </p>
+            </div>
           </div>
         </div>
       </section>

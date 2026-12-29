@@ -35,10 +35,8 @@ export default function Navbar() {
   // Main navigation MUST contain exactly: Home | Sponsors | Events | Guest of Honor | Contact
   const navLinks = [
     { name: 'Home', href: '/#hero' },
-    { name: 'Sponsors', href: '/#sponsors' },
     { name: 'Events', href: '/#events' },
     { name: 'Guest of Honor', href: '/#guests' },
-    { name: 'Contact', href: '/#contact' },
   ];
 
   const handleNavClick = (href) => {

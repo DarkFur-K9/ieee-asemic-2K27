@@ -14,6 +14,7 @@ import {
   Wrench,
   Presentation,
   Zap,
+  ExternalLink,
   Building2,
   UserCheck,
   Award
@@ -204,10 +205,15 @@ export default function VoltixLanding({ event }) {
           </nav>
 
           <div className="flex items-center gap-2.5">
-            <span className="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-[#1E3A8A] text-[#FFD76A] text-xs sm:text-sm font-semibold border border-[#38BDF8]/50">
-              <Zap className="w-3.5 h-3.5 text-[#38BDF8]" />
-              <span>Team of 2–3</span>
-            </span>
+            <a
+              href="https://forms.gle/uLyZEJQ9SX93SgBb8"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-[#1E3A8A] hover:bg-[#1D4ED8] text-[#FFD76A] text-xs sm:text-sm font-semibold border border-[#38BDF8]/60 transition-colors"
+            >
+              <span>Register</span>
+              <ExternalLink className="w-3.5 h-3.5 text-[#38BDF8]" />
+            </a>
 
             <button
               type="button"
@@ -363,10 +369,16 @@ export default function VoltixLanding({ event }) {
 
             {/* CTAs */}
             <div className="mt-7 flex flex-wrap items-center justify-center gap-3.5">
-              <span className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-gradient-to-r from-[#050C24] via-[#13224D] to-[#1D4ED8] text-[#FFD76A] font-semibold text-sm border-2 border-[#00D4FF]/80 shadow-lg">
+              <a
+                href="https://forms.gle/uLyZEJQ9SX93SgBb8"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-gradient-to-r from-[#050C24] via-[#13224D] to-[#1D4ED8] hover:opacity-95 text-[#FFD76A] font-semibold text-sm border-2 border-[#00D4FF]/80 shadow-lg transition-all"
+              >
                 <Zap className="w-4 h-4 text-[#00D4FF]" />
-                <span>Registration Opens Soon</span>
-              </span>
+                <span>Register Your Team</span>
+                <ExternalLink className="w-4 h-4 text-[#FFD76A]" />
+              </a>
 
               <button
                 type="button"
@@ -658,12 +670,22 @@ export default function VoltixLanding({ event }) {
             </div>
           </div>
 
-          <Link
-            to="/"
-            className="px-4 py-2 rounded-lg bg-[#1E3A8A] hover:bg-[#1D4ED8] border border-[#38BDF8]/60 text-xs font-semibold transition-colors"
-          >
-            Back to ASEMIC 2K27
-          </Link>
+          <div className="flex items-center gap-3">
+            <Link
+              to="/"
+              className="px-4 py-2 rounded-lg bg-white/10 hover:bg-white/20 text-xs font-semibold transition-colors"
+            >
+              Back to ASEMIC 2K27
+            </Link>
+            <a
+              href="https://forms.gle/uLyZEJQ9SX93SgBb8"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="px-4 py-2 rounded-lg bg-[#1E3A8A] hover:bg-[#1D4ED8] border border-[#38BDF8]/60 text-[#FFD76A] text-xs font-semibold transition-colors"
+            >
+              Register Now
+            </a>
+          </div>
         </div>
       </footer>
     </div>
