@@ -396,7 +396,7 @@ export default function RevantaLanding({ event }) {
               <span className="block text-[11px] font-mono font-bold tracking-wider uppercase text-[#176B9B]">
                 Event Date &amp; Time
               </span>
-              <p className="text-lg font-serif font-bold text-[#10294B] mt-0.5">21 January 2027</p>
+              <p className="text-lg font-serif font-bold text-[#10294B] mt-0.5">20 January 2027</p>
               <p className="text-xs sm:text-sm text-[#35465B] font-medium flex items-center gap-1.5 mt-1">
                 <Clock className="w-3.5 h-3.5 text-[#C5A66A]" />
                 09:30 AM – 01:30 PM
@@ -414,7 +414,8 @@ export default function RevantaLanding({ event }) {
               <span className="block text-[11px] font-mono font-bold tracking-wider uppercase text-[#7665C5]">
                 Registration Fee
               </span>
-              <p className="text-2xl font-serif font-bold text-[#10294B] mt-0.5">₹150</p>
+              <p className="text-sm font-serif font-bold text-[#10294B] mt-0.5">IEEE Member: ₹100</p>
+              <p className="text-xs font-semibold text-[#176B9B] mt-0.5">Non-IEEE: ₹150</p>
               <p className="text-xs text-[#35465B] mt-1">
                 {event.participationType} • {event.venue}
               </p>
@@ -432,7 +433,6 @@ export default function RevantaLanding({ event }) {
                 Cash Prizes
               </span>
               <p className="text-base font-serif font-bold text-[#10294B] mt-0.5">Winner: ₹1,000</p>
-              <p className="text-sm font-semibold text-[#176B9B] mt-0.5">Runner-up: ₹750</p>
             </div>
           </div>
         </div>
@@ -882,7 +882,7 @@ export default function RevantaLanding({ event }) {
               </div>
             </div>
             <p className="text-xs text-slate-300 flex items-center gap-2">
-              <Calendar className="w-4 h-4 text-[#43C5D8]" /> 21 January 2027 • 09:30 AM – 01:30 PM (IST)
+              <Calendar className="w-4 h-4 text-[#43C5D8]" /> 20 January 2027 • 09:30 AM – 01:30 PM (IST)
             </p>
             <p className="text-xs text-slate-300 flex items-center gap-2">
               <MapPin className="w-4 h-4 text-[#43C5D8]" /> Biotechnology Block (Offline)
