@@ -482,9 +482,9 @@ export default function SlytherinLanding({ event }) {
         </div>
       </section>
 
-      {/* 5.5 WINNER PRIZE — SEPARATE SECTION */}
+      {/* 5.5 WINNER & RUNNER-UP PRIZES — SEPARATE SECTION */}
       <section className="py-10 bg-[#030504] border-b border-[#15803D]/40">
-        <div className="max-w-3xl mx-auto px-4 sm:px-6">
+        <div className="max-w-3xl mx-auto px-4 sm:px-6 space-y-4">
           <div className="rounded-2xl bg-gradient-to-r from-[#071D10] via-[#050C08] to-[#071D10] border-2 border-[#16A34A]/75 p-6 shadow-[0_0_28px_rgba(14,107,56,0.2)] flex flex-col sm:flex-row items-center justify-between gap-5">
             <div className="flex items-center gap-4">
               <div className="w-12 h-12 rounded-xl bg-white p-1 border border-[#CBD5E1] shrink-0">
@@ -506,6 +506,26 @@ export default function SlytherinLanding({ event }) {
               <span className="block text-[9px] font-bold uppercase tracking-widest text-[#4ADE80]">Winner</span>
               <span className="text-2xl font-extrabold text-white">₹1,000</span>
               <span className="block text-xs font-bold text-[#4ADE80] mt-0.5">+ Internship</span>
+            </div>
+          </div>
+
+          <div className="rounded-2xl bg-gradient-to-r from-[#071D10] via-[#050C08] to-[#071D10] border border-[#CBD5E1]/40 p-5 shadow-[0_0_20px_rgba(14,107,56,0.14)] flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div className="flex items-center gap-3.5 text-center sm:text-left">
+              <div className="w-10 h-10 rounded-xl bg-[#030504] border border-[#CBD5E1]/50 flex items-center justify-center shrink-0">
+                <Award className="w-5 h-5 text-[#CBD5E1]" />
+              </div>
+              <div>
+                <span className="text-[10px] font-bold tracking-[0.22em] uppercase text-[#CBD5E1] block">
+                  Runner-up Prize
+                </span>
+                <p className="text-sm sm:text-base font-bold text-white" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>
+                  Exclusive Access to a Custom-Built Web Application
+                </p>
+              </div>
+            </div>
+
+            <div className="px-4 py-1.5 rounded-xl bg-[#030504] border border-[#CBD5E1]/45 text-center shrink-0">
+              <span className="text-[10px] font-bold uppercase tracking-widest text-[#CBD5E1]">Runner-up</span>
             </div>
           </div>
         </div>

@@ -682,7 +682,7 @@ export const eventsData = [
         designation: "Founder & CEO @ Tech Spark Academy | Co-Founder & COO @ Zentavix Private Limited"
       }
     ],
-    prizes: "Winner: Rs. 1,000 + Internship",
+    prizes: "Winner: Rs. 1,000 + Internship | Runner-up: Exclusive Access to a Custom-Built Web Application",
     facultyCoordinatorId: "fac-1",
     studentCoordinatorId: "stu-2",
     googleFormUrl: "",
