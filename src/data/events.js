@@ -434,7 +434,7 @@ export const eventsData = [
     type: "Technical Event",
     participationType: "Team of 2–3 Members (College & School Categories)",
     fee: "School: FREE | IEEE: ₹100 | Non-IEEE: ₹200",
-    date: "20 January 2027 (Thursday) • 8:00 AM – 2:30 PM",
+    date: "20 January 2027 (Thursday) • 9:00 AM – 3:00 PM",
     venue: "Jeppiaar EduCity (On-Campus Classroom)",
     shortDescription: "NOVATRIX – The Offline Technology Challenge is a two-session competition for College (MCA) and School students featuring Digital Detectives (40%) and The Application Arena (60%).",
     detailedDescription: "NOVATRIX, presented by ASEMIC 2K27 in association with IEEE Computer Society & IEEE Communication Society and in collaboration with the Department of MCA, is a two-session offline technology competition with separate College (MCA Technical Championship) and School (School Innovation Championship) categories.",
@@ -471,6 +471,19 @@ export const eventsData = [
       "Session 2 Breakdown: Innovation (25), Technical Implementation (25), Practical Usefulness (20), Presentation (15), Teamwork (15)"
     ],
     prizes: "College & School Winners: Cash Prize + Trophy + Certificate | Runners-up: Trophy + Certificate",
+    juryMembers: [
+      {
+        name: "Casbro V",
+        designation: "System Engineer • Generative AI / Agentic AI Engineer",
+        organization: "Tata Consultancy Services (TCS)"
+      },
+      {
+        name: "Nixon Ebenezar",
+        designation: "Founder & Director | Entrepreneur | Research & Innovation Mentor",
+        organization: "TechKnots LLP",
+        linkedin: "https://www.linkedin.com/in/nixon-ebenezar"
+      }
+    ],
     facultyCoordinatorId: "fac-2",
     studentCoordinatorId: "stu-3",
     googleFormUrl: "https://docs.google.com/forms/d/e/1FAIpQLSe1X_8TRS-PPSnZn6tVrrIjElwgF7F0YeXdtNdNVdDn2kObzQ/viewform?usp=header",

@@ -16,13 +16,15 @@ import {
   Building2,
   UserCheck,
   Award,
-  Layers
+  Layers,
+  Linkedin
 } from 'lucide-react';
 import asemicShortLogo from '../assets/asemic_short_logo.png';
 import novatrixLogo from '../assets/events/novatrix.png';
 import deepaImg from '../assets/novatrix/deepa.png';
 import anandhaImg from '../assets/novatrix/anandha.png';
 import mcaLogo from '../assets/novatrix/mca_logo.png';
+import nixonImg from '../assets/novatrix/nixon.jpg';
 import jecLogo from '../assets/revanta/01_jec_logo.png';
 import ieeeLogo from '../assets/revanta/02_ieee_logo.png';
 import sacLogo from '../assets/revanta/05_sac_logo.png';
@@ -312,7 +314,7 @@ export default function NovatrixLanding({ event }) {
 
               <div className="rounded-full bg-white border-2 border-[#083331]/85 px-4 py-2.5 flex items-center justify-center gap-2.5 shadow-xs">
                 <Clock className="w-4 h-4 text-[#9A6512] shrink-0" />
-                <span className="text-xs sm:text-sm font-bold text-[#083331]">8:00 AM – 2:30 PM</span>
+                <span className="text-xs sm:text-sm font-bold text-[#083331]">9:00 AM – 3:00 PM</span>
               </div>
 
               <div className="rounded-full bg-white border-2 border-[#083331]/85 px-4 py-2.5 flex items-center justify-center gap-2.5 shadow-xs">
@@ -639,21 +641,90 @@ export default function NovatrixLanding({ event }) {
         </div>
       </section>
 
-      {/* 7. JURY — YET TO BE CONFIRMED */}
-      <section id="nv-jury" className="py-10 bg-white border-b border-[#C69335]/40">
-        <div className="max-w-lg mx-auto px-4 sm:px-6 text-center">
-          <span className="text-[10px] font-bold tracking-[0.22em] uppercase text-[#B48228]">
-            Evaluation Panel
-          </span>
-          <h2 className="text-2xl font-bold text-[#0E4B49] mt-0.5 mb-5" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>
-            Meet the Jury
-          </h2>
-          <div className="rounded-xl bg-[#0E4B49] border-2 border-[#C69335]/80 p-6 text-white flex flex-col items-center gap-2 shadow-md">
-            <UserCheck className="w-8 h-8 text-[#FFD76A]" />
-            <span className="text-lg font-bold tracking-wider uppercase text-[#FFD76A]">
-              Yet To Be Confirmed
+      {/* 7. JURY — REDESIGNED SYMMETRIC TWO-COLUMN PANEL */}
+      <section id="nv-jury" className="py-14 bg-white border-b border-[#C69335]/40">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6">
+          <div className="text-center mb-9">
+            <span className="inline-block px-4 py-1 rounded-full bg-[#083331] text-[#FFD76A] border border-[#DDAF32]/75 text-[10px] font-bold tracking-[0.22em] uppercase">
+              Evaluation Panel
             </span>
-            <p className="text-xs text-[#F3E2B3]">Jury member details will be announced shortly.</p>
+            <h2
+              className="text-2xl sm:text-3xl font-bold text-[#083331] mt-2.5"
+              style={{ fontFamily: "'Space Grotesk', sans-serif" }}
+            >
+              Meet the Jury
+            </h2>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 items-stretch">
+            {/* Jury 1: Casbro V */}
+            <div className="group relative overflow-hidden rounded-2xl bg-[#083331] text-white border-2 border-[#DDAF32]/85 p-7 shadow-lg flex flex-col items-center text-center justify-between">
+              <div className="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-[#DDAF32] via-[#FFD76A] to-[#DDAF32]" />
+              <div className="flex flex-col items-center">
+                <div className="w-28 h-28 rounded-full bg-white/10 border-[3px] border-[#FFD76A] text-[#FFD76A] font-extrabold text-3xl flex items-center justify-center shadow-md mb-4">
+                  CV
+                </div>
+                <span className="inline-block text-[10px] font-bold uppercase tracking-[0.2em] px-3 py-0.5 rounded-full bg-[#DDAF32] text-[#083331] mb-2">
+                  Industry Jury
+                </span>
+                <h3
+                  className="text-xl sm:text-2xl font-bold text-white tracking-tight"
+                  style={{ fontFamily: "'Space Grotesk', sans-serif" }}
+                >
+                  Casbro V
+                </h3>
+                <p className="text-sm font-semibold text-[#FFD76A] mt-1">
+                  System Engineer
+                </p>
+                <p className="text-xs sm:text-sm text-white/85 mt-1">
+                  Generative AI / Agentic AI Engineer
+                </p>
+                <p className="text-xs text-[#F3E2B3]/90 mt-2 pt-2 border-t border-white/15 w-full">
+                  Tata Consultancy Services (TCS)
+                </p>
+              </div>
+            </div>
+
+            {/* Jury 2: Nixon Ebenezar */}
+            <div className="group relative overflow-hidden rounded-2xl bg-[#083331] text-white border-2 border-[#DDAF32]/85 p-7 shadow-lg flex flex-col items-center text-center justify-between">
+              <div className="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-[#DDAF32] via-[#FFD76A] to-[#DDAF32]" />
+              <div className="flex flex-col items-center">
+                <div className="w-28 h-28 rounded-full bg-white/10 border-[3px] border-[#FFD76A] overflow-hidden shadow-md mb-4">
+                  <img
+                    src={nixonImg}
+                    alt="Nixon Ebenezar"
+                    className="w-full h-full object-cover object-top"
+                  />
+                </div>
+                <span className="inline-block text-[10px] font-bold uppercase tracking-[0.2em] px-3 py-0.5 rounded-full bg-[#DDAF32] text-[#083331] mb-2">
+                  Industry Jury
+                </span>
+                <h3
+                  className="text-xl sm:text-2xl font-bold text-white tracking-tight"
+                  style={{ fontFamily: "'Space Grotesk', sans-serif" }}
+                >
+                  Nixon Ebenezar
+                </h3>
+                <p className="text-sm font-semibold text-[#FFD76A] mt-1">
+                  Founder &amp; Director – TechKnots LLP
+                </p>
+                <p className="text-xs sm:text-sm text-white/85 mt-1">
+                  Entrepreneur | Research &amp; Innovation Mentor
+                </p>
+              </div>
+
+              <div className="mt-5 pt-4 border-t border-white/15 w-full flex justify-center">
+                <a
+                  href="https://www.linkedin.com/in/nixon-ebenezar"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-[#0A66C2] hover:bg-[#004182] text-white text-xs font-semibold transition-colors shadow-sm"
+                >
+                  <Linkedin className="w-3.5 h-3.5" />
+                  <span>LinkedIn Profile</span>
+                </a>
+              </div>
+            </div>
           </div>
         </div>
       </section>
