@@ -77,8 +77,9 @@ const tracksData = {
     subtitle: 'Transforming Photonics into Technology',
     eligibility: 'UG & PG — ECE, CSE, IT, EEE, AI & DS, AIML, Physics & related',
     fee: '₹100 (IEEE) | ₹150 (Non-IEEE)',
-    venue: 'Chamber 3 & IT Lab (Offline)',
-    prize: 'Winner — ₹1,000',
+    venue: 'Chamber 3 (Offline)',
+    prize: 'Winner: Cash Prize, Medals & Certificate',
+    runnerPrize: 'Runner-up: Medals & Certificate',
     description:
       'A team-based innovation challenge where participants build working IT/digital solutions (software, web apps, data visualization, or simulations) for real-world Photonics problems.',
     flow: [
@@ -104,9 +105,10 @@ const tracksData = {
     eligibility: 'Open to School Students',
     fee: 'FREE Entry',
     venue: 'IT Lab (Offline)',
-    prize: 'Certificates',
+    prize: 'Winner & Runner-up: Medals & Certificates',
+    runnerPrize: null,
     description:
-      'An exciting three-round challenge combining Python programming, basic optical concepts, and Photonics case-study reasoning — with zero elimination.',
+      'An exciting three-round challenge combining programming, basic optical concepts, and Photonics case-study reasoning — with zero elimination.',
     flow: [
       { step: '01', title: 'Round 1 — Codecracker', desc: 'Complete missing lines in programs to get the right output.' },
       { step: '02', title: 'Round 2 — Photon Detective', desc: 'Match Photonics and basic optics question cards with correct answers.' },
@@ -448,9 +450,12 @@ export default function ItophosLanding({ event }) {
 
                 <div className="px-4 py-2.5 rounded-xl bg-white text-[#0A2540] border border-[#99C8FF] shrink-0 text-left md:text-right">
                   <span className="block text-[10px] font-bold uppercase tracking-widest text-[#1D6FE0]">
-                    Prize
+                    Prizes
                   </span>
-                  <span className="block text-base font-bold text-[#0A2540]">{current.prize}</span>
+                  <span className="block text-xs sm:text-sm font-bold text-[#0A2540] leading-snug">{current.prize}</span>
+                  {current.runnerPrize && (
+                    <span className="block text-xs font-semibold text-[#0D5AC4] leading-snug mt-0.5">{current.runnerPrize}</span>
+                  )}
                 </div>
               </div>
 
@@ -615,12 +620,12 @@ export default function ItophosLanding({ event }) {
         </div>
       </section>
 
-      {/* 7. JURY — INDUSTRY EXPERT */}
+      {/* 7. JURY — INDUSTRY EXPERT (COLLEGE EVENT ONLY) */}
       <section id="ito-jury" className="py-12 bg-white border-b border-[#CBE2FF]">
         <div className="max-w-2xl mx-auto px-4 sm:px-6">
           <div className="text-center mb-7">
             <span className="text-[11px] font-bold tracking-[0.22em] uppercase text-[#1D6FE0]">
-              Industry Jury
+              College Track Jury • LIGHT TO TECH
             </span>
             <h2
               className="text-2xl sm:text-3xl font-bold text-[#0A2540] mt-1"
@@ -628,6 +633,9 @@ export default function ItophosLanding({ event }) {
             >
               Meet the Jury
             </h2>
+            <p className="text-xs text-[#0F2942]/75 mt-1.5">
+              Applicable to the college event (LIGHT TO TECH) only — no jury for the school event (LYTE BYTE).
+            </p>
           </div>
 
           <div className="relative overflow-hidden rounded-2xl bg-gradient-to-br from-[#0A2540] to-[#0D5AC4] border-2 border-[#64A8FF] p-6 sm:p-7 shadow-lg text-white flex flex-col sm:flex-row items-center gap-6">
@@ -750,7 +758,7 @@ export default function ItophosLanding({ event }) {
               <Clock className="w-4 h-4 text-[#64A8FF]" /> Deadline: 18 January
             </p>
             <p className="text-xs text-[#CBE2FF] flex items-center gap-2">
-              <MapPin className="w-4 h-4 text-[#64A8FF]" /> Chamber 3 &amp; IT Lab (Offline)
+              <MapPin className="w-4 h-4 text-[#64A8FF]" /> Chamber 3 (College) • IT Lab (School)
             </p>
             <p className="text-xs text-[#CBE2FF] flex items-center gap-2">
               <Building2 className="w-4 h-4 text-[#64A8FF]" /> IEEE Photonics Society &amp; Department of IT
