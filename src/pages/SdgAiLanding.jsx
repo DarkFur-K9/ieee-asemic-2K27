@@ -59,9 +59,26 @@ const navLinks = [
   { name: 'Home', href: '#sdg-hero' },
   { name: 'Categories', href: '#sdg-tracks' },
   { name: 'Agenda', href: '#sdg-agenda' },
+  { name: 'Problems', href: '#sdg-problems' },
   { name: 'Rules', href: '#sdg-rules' },
   { name: 'Jury', href: '#sdg-jury' },
   { name: 'Contact', href: '#sdg-contact' }
+];
+
+const problemStatements = [
+  { title: 'Forest Fire Detection', question: 'How can AI detect forest fires at an early stage?' },
+  { title: 'Animal Tracking', question: 'How can AI track wildlife movements and prevent habitat loss?' },
+  { title: 'Biodiversity Conservation', question: 'How can AI identify and monitor different plant and animal species?' },
+  { title: 'Illegal Hunting Detection', question: 'How can AI help detect and prevent illegal hunting?' },
+  { title: 'Tree Health Monitoring', question: 'How can AI identify diseases affecting forest trees?' },
+  { title: 'Soil Protection', question: 'How can AI detect soil degradation and prevent erosion?' },
+  { title: 'Habitat Restoration', question: 'How can AI identify damaged forest areas for restoration?' },
+  { title: 'Invasive Species Detection', question: 'How can AI identify harmful invasive species?' },
+  { title: 'Water Resource Monitoring', question: 'How can AI monitor water availability in forest ecosystems?' },
+  { title: 'Pollution Detection', question: 'How can AI detect environmental pollution in forests?' },
+  { title: 'Human–Wildlife Conflict', question: 'How can AI reduce conflicts between humans and wild animals?' },
+  { title: 'Smart Plantation', question: 'How can AI recommend suitable native trees for reforestation?' },
+  { title: 'Ecosystem Health Prediction', question: 'How can AI predict environmental changes and help maintain forest ecosystem balance?' }
 ];
 
 const agendaItems = [
@@ -491,8 +508,42 @@ export default function SdgAiLanding({ event }) {
         </div>
       </section>
 
+      {/* 3.75 PROBLEM STATEMENTS */}
+      <section id="sdg-problems" className="py-14 bg-white border-b border-[#C59B38]/40">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-10">
+            <span className="inline-block px-4 py-1 rounded-full bg-[#1E1B4B] text-[#FFD76A] border border-[#DDAF32]/75 text-[10px] font-bold tracking-[0.22em] uppercase">
+              13 SDG Focus Challenges
+            </span>
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#1E1B4B] mt-2.5" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>
+              Problem Statements
+            </h2>
+            <div className="w-14 h-1 rounded-full bg-gradient-to-r from-[#1E1B4B] via-[#DDAF32] to-[#7C3AED] mx-auto mt-3" />
+          </div>
+
+          <div className="space-y-3">
+            {problemStatements.map((ps, idx) => (
+              <div
+                key={ps.title}
+                className="rounded-xl bg-[#F5F0FF] border-2 border-[#C59B38]/55 hover:border-[#DDAF32] px-4 py-3.5 sm:px-5 sm:py-4 flex items-start gap-4 transition-colors shadow-xs"
+              >
+                <span className="w-8 h-8 rounded-lg bg-[#1E1B4B] border border-[#DDAF32]/75 text-[#FFD76A] text-xs font-extrabold flex items-center justify-center shrink-0 mt-0.5">
+                  {String(idx + 1).padStart(2, '0')}
+                </span>
+                <div>
+                  <h3 className="text-sm sm:text-base font-bold text-[#1E1B4B]" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>
+                    {ps.title}
+                  </h3>
+                  <p className="text-xs sm:text-sm text-[#312E81] mt-0.5">{ps.question}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* 4. RULES & JUDGING CRITERIA */}
-      <section id="sdg-rules" className="py-12 bg-white border-b border-[#C59B38]/40">
+      <section id="sdg-rules" className="py-12 bg-[#F5F0FF] border-b border-[#C59B38]/40">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-6">
           <div className="lg:col-span-7 rounded-2xl bg-white border-2 border-[#C59B38]/75 p-6 shadow-xs">
             <span className="text-[10px] font-bold tracking-[0.2em] uppercase text-[#9A6B13]">Guidelines</span>

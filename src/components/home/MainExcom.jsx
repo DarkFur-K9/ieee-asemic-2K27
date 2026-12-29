@@ -1,9 +1,9 @@
 import React from 'react';
 import { Award } from 'lucide-react';
 import padmavathiPhoto from '../../assets/guests/padmavathi.png';
-import sriramPhoto from '../../assets/guests/sriram.png';
 import kamaleshPhoto from '../../assets/guests/kamalesh.png';
 import suhhasPhoto from '../../assets/guests/suhhas.png';
+import jagaPhoto from '../../assets/home/jaga.png';
 
 const excomMembers = [
   {
@@ -13,22 +13,28 @@ const excomMembers = [
     photo: padmavathiPhoto
   },
   {
-    name: 'Sri Ram R',
-    role: 'Vice Chairperson',
-    org: 'IEEE Student Branch of Jeppiaar Engineering College',
-    photo: sriramPhoto
-  },
-  {
     name: 'Kamaleshwaran M',
     role: 'Secretary',
     org: 'IEEE Student Branch of Jeppiaar Engineering College',
     photo: kamaleshPhoto
+  }
+];
+
+const committeeMembers = [
+  {
+    name: 'Karthikeyan',
+    role: 'Designing Committee',
+    initials: 'K'
   },
   {
     name: 'Suhaas P',
-    role: 'Treasurer',
-    org: 'IEEE Student Branch of Jeppiaar Engineering College',
+    role: 'Content Committee',
     photo: suhhasPhoto
+  },
+  {
+    name: 'Jagadeswaran P',
+    role: 'Website Committee',
+    photo: jagaPhoto
   }
 ];
 
@@ -54,8 +60,8 @@ export default function MainExcom() {
           <div className="w-16 h-1 bg-gradient-to-r from-[#046B45] via-[#DDAF32] to-[#00A86B] mx-auto mt-6 rounded-full"></div>
         </div>
 
-        {/* 4-Column ExCom Grid */}
-        <div className="max-w-6xl mx-auto grid grid-cols-2 lg:grid-cols-4 gap-x-4 gap-y-8 sm:gap-8 text-center">
+        {/* 2-Column ExCom Grid */}
+        <div className="max-w-2xl mx-auto grid grid-cols-2 gap-x-4 gap-y-8 sm:gap-10 text-center">
           {excomMembers.map((member) => (
             <div key={member.name} className="flex flex-col items-center">
               <div className="w-28 h-28 sm:w-36 sm:h-36 rounded-full p-1 bg-gradient-to-br from-[#FFD76A] via-[#DDAF32] to-[#046B45] shadow-[0_0_28px_rgba(221,175,50,0.2)] mb-3 sm:mb-4">
@@ -76,6 +82,42 @@ export default function MainExcom() {
               </p>
             </div>
           ))}
+        </div>
+
+        {/* Committees Subsection */}
+        <div className="mt-20 pt-14 border-t border-[#DDAF32]/20">
+          <div className="text-center max-w-3xl mx-auto mb-12">
+            <h3 className="text-2xl sm:text-4xl font-serif font-bold text-[#F5F1E7] tracking-tight">
+              Committees
+            </h3>
+            <div className="w-12 h-1 bg-gradient-to-r from-[#046B45] via-[#DDAF32] to-[#00A86B] mx-auto mt-4 rounded-full"></div>
+          </div>
+
+          <div className="max-w-4xl mx-auto grid grid-cols-1 sm:grid-cols-3 gap-8 text-center">
+            {committeeMembers.map((member) => (
+              <div key={member.name} className="flex flex-col items-center">
+                <div className="w-28 h-28 sm:w-32 sm:h-32 rounded-full p-1 bg-gradient-to-br from-[#FFD76A] via-[#DDAF32] to-[#046B45] shadow-[0_0_24px_rgba(221,175,50,0.18)] mb-3 sm:mb-4">
+                  {member.photo ? (
+                    <img
+                      src={member.photo}
+                      alt={member.name}
+                      className="w-full h-full rounded-full object-cover object-top border-2 border-[#050706]"
+                    />
+                  ) : (
+                    <div className="w-full h-full rounded-full bg-[#0A1410] border-2 border-[#050706] flex items-center justify-center text-[#FFD76A] font-serif font-bold text-2xl sm:text-3xl">
+                      {member.initials}
+                    </div>
+                  )}
+                </div>
+                <h4 className="text-base sm:text-lg font-serif font-bold text-[#F5F1E7] leading-snug">
+                  {member.name}
+                </h4>
+                <p className="text-xs sm:text-sm font-medium text-[#FFD76A] mt-1">
+                  {member.role}
+                </p>
+              </div>
+            ))}
+          </div>
         </div>
       </div>
     </section>
