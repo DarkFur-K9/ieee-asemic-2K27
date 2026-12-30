@@ -288,7 +288,7 @@ export const eventsData = [
     type: "Technical Event",
     participationType: "Team of 2–4 Members",
     fee: "Rs. 100 (IEEE) | Rs. 150 (Non-IEEE) | Free (School)",
-    date: "20 January 2027 — 09:30 AM to 02:30 PM (IST)",
+    date: "20 January 2027 — 09:00 AM to 03:00 PM (IST)",
     venue: "Chamber 3 (College) | IT Lab (School)",
     deadline: "18 January 2027",
     maxTeams: null,

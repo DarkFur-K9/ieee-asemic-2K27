@@ -356,7 +356,7 @@ export default function ItophosLanding({ event }) {
         <div className="max-w-6xl mx-auto grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
           {[
             { img: eventDateImg, value: '20 JANUARY', label: 'Event Date (Offline)' },
-            { img: eventScheduleImg, value: '9:30 AM – 2:30 PM', label: 'Event Time (IST)' },
+            { img: eventScheduleImg, value: '9:00 AM – 3:00 PM', label: 'Event Time (IST)' },
             { img: registrationFeeImg, value: '₹100 / ₹150 | FREE', label: 'College / School' },
             { img: challengeOverviewImg, value: '2–4 MEMBERS', label: 'Team Size' }
           ].map((item) => (
@@ -752,7 +752,7 @@ export default function ItophosLanding({ event }) {
               </div>
             </div>
             <p className="text-xs text-[#CBE2FF] flex items-center gap-2">
-              <Calendar className="w-4 h-4 text-[#64A8FF]" /> 20 January • 9:30 AM – 2:30 PM (IST)
+              <Calendar className="w-4 h-4 text-[#64A8FF]" /> 20 January • 9:00 AM – 3:00 PM (IST)
             </p>
             <p className="text-xs text-[#CBE2FF] flex items-center gap-2">
               <Clock className="w-4 h-4 text-[#64A8FF]" /> Deadline: 18 January
