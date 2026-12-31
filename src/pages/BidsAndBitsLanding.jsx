@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion, useReducedMotion, AnimatePresence } from 'framer-motion';
 import {
+  Calendar,
   MapPin,
   Phone,
   Mail,
@@ -35,13 +36,11 @@ import photonicLogo from '../assets/revanta/societies/photonic_logo.png';
 import sightLogo from '../assets/revanta/societies/sight_logo.png';
 import spsLogo from '../assets/revanta/societies/sps_logo.png';
 import wieLogo from '../assets/revanta/societies/wie_logo.png';
-import eventDateImg from '../assets/revanta/event_date_and_time.jpg';
 import registrationFeeImg from '../assets/revanta/registration_fee.jpg';
 import prizeImg from '../assets/revanta/prize.jpg';
 import challengeOverviewImg from '../assets/revanta/challenge_overview.jpg';
 import eventScheduleImg from '../assets/revanta/event_schedule_and_rounds.jpg';
 import rulesRegImg from '../assets/revanta/rules_and_regulation.jpg';
-import judgingCriteriaImg from '../assets/revanta/judging_criteria.jpg';
 
 const heroPartnerLogos = [
   { src: jecLogo, alt: 'Jeppiaar Engineering College' },
@@ -117,7 +116,7 @@ const roundModules = [
 ];
 
 const agendaItems = [
-  { time: '9:00 – 9:30 AM', title: 'Registration & Reporting', sub: 'Team check-in at VLSI Lab & ECE Seminar Hall' },
+  { time: '9:00 – 9:30 AM', title: 'Registration & Reporting', sub: 'Team check-in at VLSI Lab' },
   { time: '9:30 – 9:45 AM', title: 'Photo Session', sub: 'Official team & symposium group photograph' },
   { time: '9:45 – 10:15 AM', title: 'Round 1 – Signal Escape', sub: 'Escape-room quiz on signals & basic electronics', highlight: true },
   { time: '10:15 – 10:30 AM', title: 'Break', sub: 'Short refreshment break' },
@@ -125,13 +124,6 @@ const agendaItems = [
   { time: '11:00 AM – 12:45 PM', title: 'Round 3 – Build & Decode', sub: 'Circuit construction & signal-decoding bonus unlock', highlight: true },
   { time: '12:45 – 1:30 PM', title: 'Lunch Break', sub: 'Afternoon recess' },
   { time: '1:30 – 2:30 PM', title: 'Round 4 – Pitch Your Innovation & Results', sub: 'Jury prototype pitches & winner announcement', highlight: true }
-];
-
-const criteria = [
-  { label: 'Functionality of the Circuit', pct: 30 },
-  { label: 'Technical Understanding', pct: 25 },
-  { label: 'Creativity & Innovation', pct: 25 },
-  { label: 'Presentation Skills', pct: 20 }
 ];
 
 const studentLeads = [
@@ -377,7 +369,9 @@ export default function BidsAndBitsLanding({ event }) {
       <section className="py-8 bg-white border-b border-[#C59B38]/40">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
           <div className="rounded-xl bg-[#FAF8FF] border border-[#C59B38]/60 p-4 flex items-center gap-3.5 shadow-xs">
-            <img src={eventDateImg} alt="Deadline" className="w-11 h-11 rounded-lg object-cover border border-[#DDAF32]/70 shrink-0" />
+            <div className="w-11 h-11 rounded-lg bg-[#F3EEFF] border border-[#DDAF32]/70 flex items-center justify-center shrink-0">
+              <Calendar className="w-5 h-5 text-[#6D28D9]" />
+            </div>
             <div>
               <span className="block text-[10px] font-bold uppercase tracking-wider text-[#9A6B13]">Registration Deadline</span>
               <span className="text-sm font-bold text-[#111D5E]">18 January 2027</span>
@@ -388,7 +382,8 @@ export default function BidsAndBitsLanding({ event }) {
             <img src={registrationFeeImg} alt="Registration Fee" className="w-11 h-11 rounded-lg object-cover border border-[#DDAF32]/70 shrink-0" />
             <div>
               <span className="block text-[10px] font-bold uppercase tracking-wider text-[#9A6B13]">Team Size &amp; Fee</span>
-              <span className="text-sm font-bold text-[#111D5E]">2–5 Members • ₹150 / Team</span>
+              <span className="block text-sm font-bold text-[#111D5E]">2–3 Members</span>
+              <span className="block text-xs font-semibold text-[#5B21B6]">IEEE: ₹100 | Non-IEEE: ₹150</span>
             </div>
           </div>
 
@@ -396,7 +391,7 @@ export default function BidsAndBitsLanding({ event }) {
             <img src={challengeOverviewImg} alt="Eligibility" className="w-11 h-11 rounded-lg object-cover border border-[#DDAF32]/70 shrink-0" />
             <div>
               <span className="block text-[10px] font-bold uppercase tracking-wider text-[#9A6B13]">Eligibility</span>
-              <span className="text-sm font-bold text-[#111D5E]">Engineering Students (ECE / EEE)</span>
+              <span className="text-sm font-bold text-[#111D5E]">Open to All College Students (Any Year / Dept.)</span>
             </div>
           </div>
 
@@ -406,7 +401,7 @@ export default function BidsAndBitsLanding({ event }) {
             </div>
             <div>
               <span className="block text-[10px] font-bold uppercase tracking-wider text-[#9A6B13]">Venue</span>
-              <span className="text-sm font-bold text-[#111D5E]">VLSI Lab &amp; ECE Seminar Hall</span>
+              <span className="text-sm font-bold text-[#111D5E]">VLSI Lab</span>
             </div>
           </div>
         </div>
@@ -517,11 +512,11 @@ export default function BidsAndBitsLanding({ event }) {
         </div>
       </section>
 
-      {/* 6. RULES & JUDGING CRITERIA */}
+      {/* 6. RULES & REGULATIONS */}
       <section id="bb-rules" className="py-12 bg-[#FAF8FF] border-b border-[#C59B38]/40">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           {/* Rules */}
-          <div className="lg:col-span-7 rounded-2xl bg-white border-2 border-[#C59B38]/60 p-6 shadow-xs">
+          <div className="rounded-2xl bg-white border-2 border-[#C59B38]/60 p-6 shadow-xs">
             <div className="flex items-center gap-3 mb-4">
               <img src={rulesRegImg} alt="Rules" className="w-10 h-10 rounded-lg object-cover border border-[#DDAF32]/75" />
               <div>
@@ -541,42 +536,6 @@ export default function BidsAndBitsLanding({ event }) {
                 </li>
               ))}
             </ul>
-          </div>
-
-          {/* Judging Criteria */}
-          <div className="lg:col-span-5 rounded-2xl bg-white border-2 border-[#C59B38]/75 p-6 shadow-xs flex flex-col justify-between">
-            <div>
-              <div className="flex items-center gap-3 mb-5">
-                <img src={judgingCriteriaImg} alt="Judging" className="w-10 h-10 rounded-lg object-cover border border-[#DDAF32]/75" />
-                <div>
-                  <span className="text-[10px] font-bold tracking-[0.2em] uppercase text-[#9A6B13]">Round 4 Evaluation</span>
-                  <h2 className="text-xl font-bold text-[#111D5E]" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>
-                    Judging Criteria
-                  </h2>
-                </div>
-              </div>
-
-              <div className="space-y-4">
-                {criteria.map((c) => (
-                  <div key={c.label}>
-                    <div className="flex justify-between text-xs sm:text-sm font-semibold text-[#111D5E] mb-1">
-                      <span>{c.label}</span>
-                      <span className="text-[#9A6B13] font-bold">{c.pct}%</span>
-                    </div>
-                    <div className="h-2 rounded-full bg-[#EDE9FE] overflow-hidden">
-                      <div
-                        className="h-full rounded-full bg-gradient-to-r from-[#111D5E] via-[#6D28D9] to-[#DDAF32]"
-                        style={{ width: `${c.pct}%` }}
-                      />
-                    </div>
-                  </div>
-                ))}
-              </div>
-            </div>
-
-            <p className="mt-6 pt-3 border-t border-[#DDAF32]/35 text-[11px] font-mono text-[#9A6B13] font-semibold text-center">
-              Total Weightage: 100% • Jury Decision is Final
-            </p>
           </div>
         </div>
       </section>

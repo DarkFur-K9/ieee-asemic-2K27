@@ -16,7 +16,8 @@ import {
   Presentation,
   Building2,
   UserCheck,
-  CheckCircle2
+  CheckCircle2,
+  ExternalLink
 } from 'lucide-react';
 import asemicShortLogo from '../assets/asemic_short_logo.png';
 import sdgAiLogo from '../assets/events/sdg_ai.png';
@@ -347,10 +348,16 @@ export default function SdgAiLanding({ event }) {
 
             {/* CTAs */}
             <div className="mt-7 flex flex-wrap items-center justify-center gap-3.5">
-              <span className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-[#1E1B4B] text-[#FBBF24] font-semibold text-sm border-2 border-[#DDAF32] shadow-md">
+              <a
+                href={event?.googleFormUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-[#1E1B4B] hover:bg-[#2E2A6E] text-[#FBBF24] font-semibold text-sm border-2 border-[#DDAF32] shadow-md transition-all"
+              >
                 <Sparkles className="w-4 h-4 text-[#FFD76A]" />
-                <span>Registration Opens Soon</span>
-              </span>
+                <span>Register Your Team</span>
+                <ExternalLink className="w-4 h-4 text-[#FFD76A]" />
+              </a>
 
               <button
                 type="button"

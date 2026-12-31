@@ -561,10 +561,11 @@ export const eventsData = [
     departmentId: "ece",
     departmentName: "Electronics & Communication Engineering",
     type: "Technical Event",
-    participationType: "Team of 2–5 Members",
-    fee: "₹150 per Team",
+    participationType: "Team of 2–3 Members",
+    fee: "IEEE: ₹100 | Non-IEEE: ₹150",
     date: "20 January 2027 • 9:00 AM – 2:30 PM",
-    venue: "VLSI Lab and ECE Seminar Hall, Jeppiaar Engineering College (Autonomous)",
+    venue: "VLSI Lab, Jeppiaar Engineering College (Autonomous)",
+    eligibility: "Open to all college students of any year or department",
     shortDescription: "BIDS AND BITS is a hands-on electronics challenge in four rounds: solve a signal-themed escape room, bid for components in an auction, build a working circuit while decoding hidden signals, and pitch your prototype.",
     detailedDescription: "BIDS AND BITS, organised by the IEEE Signal Processing Society (IEEE SPS) in collaboration with the Department of ECE as part of ASEMIC 2K27, is a one-day electronics build-a-thon testing technical knowledge, strategy, and innovation across four dynamic rounds.",
     objectives: [
@@ -599,7 +600,7 @@ export const eventsData = [
       }
     ],
     rules: [
-      "Participation is open to engineering students (mainly ECE and EEE); teams of 2–5 members must register and pay ₹150 per team.",
+      "Participation is open to all college students of any year or department; teams of 2–3 members must register and pay ₹100 (IEEE members) or ₹150 (non-IEEE members) per team.",
       "Participants must work in teams throughout the event.",
       "Each team must use a development board provided by the organizers.",
       "Teams must manage their auction budget carefully. No additional budget will be provided.",
@@ -610,12 +611,7 @@ export const eventsData = [
       "All circuits and prototypes must follow the safety guidelines provided by the organizers.",
       "The jury's decision will be final."
     ],
-    evaluationCriteria: [
-      "Functionality of the circuit (30%)",
-      "Technical understanding (25%)",
-      "Creativity and innovation (25%)",
-      "Presentation skills (20%)"
-    ],
+    evaluationCriteria: [],
     prizes: "Winner: Rs. 1,000 Cash Prize + Medals for Winner & Runner-up Teams",
     facultyCoordinatorId: "fac-2",
     studentCoordinatorId: "stu-3",
@@ -738,7 +734,7 @@ export const eventsData = [
     prizes: "To Be Announced",
     facultyCoordinatorId: "fac-3",
     studentCoordinatorId: "stu-4",
-    googleFormUrl: "",
+    googleFormUrl: "https://docs.google.com/forms/d/e/1FAIpQLSecv8435VAmNn01wuxd0W2eHIh78RTuTmVIuQOoPePQaM57Fw/viewform?usp=publish-editor",
     isPlaceholder: false
   },
   {
