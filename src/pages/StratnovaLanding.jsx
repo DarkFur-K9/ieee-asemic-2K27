@@ -15,7 +15,8 @@ import {
   Target,
   TrendingUp,
   Building2,
-  UserCheck
+  UserCheck,
+  Linkedin
 } from 'lucide-react';
 import asemicShortLogo from '../assets/asemic_short_logo.png';
 import stratnovaLogo from '../assets/events/stratnova.png';
@@ -399,29 +400,57 @@ export default function StratnovaLanding({ event }) {
 
       {/* 4. CONFIRMED INDUSTRY JURY */}
       <section id="sn-jury" className="py-12 bg-[#EAF4FF] border-b border-[#C59B38]/40">
-        <div className="max-w-xl mx-auto px-4 sm:px-6">
-          <div className="text-center mb-6">
+        <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-8">
             <span className="text-[10px] font-bold tracking-[0.22em] uppercase text-[#9A6512]">
               Evaluation Panel
             </span>
             <h2 className="text-2xl sm:text-3xl font-bold text-[#101E5A] mt-0.5" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>
-              Meet the Jury
+              Meet the Industry Expert
             </h2>
           </div>
 
           {jury && (
-            <div className="relative overflow-hidden rounded-2xl bg-white border-2 border-[#DDAF32] p-6 shadow-md text-center">
+            <div className="relative overflow-hidden rounded-2xl bg-white border-2 border-[#DDAF32] shadow-md flex flex-col sm:flex-row items-center">
               <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-[#101E5A] via-[#DDAF32] to-[#1D358C]" />
-              <div className="w-14 h-14 rounded-2xl bg-[#101E5A] border border-[#DDAF32] mx-auto flex items-center justify-center text-[#FFD76A] mb-3">
-                <UserCheck className="w-7 h-7" />
+              <div className="w-full sm:w-56 bg-[#F3F9FF] shrink-0 overflow-hidden sm:self-stretch flex items-center justify-center">
+                {jury.photo ? (
+                  <img
+                    src={jury.photo}
+                    alt={jury.name}
+                    className="w-full h-72 sm:h-full object-cover object-top block"
+                  />
+                ) : (
+                  <UserCheck className="w-12 h-12 text-[#1D358C]" />
+                )}
               </div>
-              <span className="inline-block text-[10px] font-bold uppercase tracking-[0.2em] px-3 py-0.5 rounded-full bg-[#EFF6FF] text-[#101E5A] border border-[#C59B38]/60">
-                {jury.designation} • {jury.organization}
-              </span>
-              <h3 className="text-xl sm:text-2xl font-bold text-[#101E5A] mt-2" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>
-                {jury.name}
-              </h3>
-              <p className="text-xs sm:text-sm text-[#1E336E] mt-2 leading-relaxed">{jury.expertise}</p>
+              <div className="p-6 sm:p-7 flex-1 text-center sm:text-left space-y-2.5">
+                <span className="inline-block text-[10px] font-bold uppercase tracking-[0.2em] px-2.5 py-0.5 rounded-full bg-[#EFF6FF] text-[#101E5A] border border-[#C59B38]/60">
+                  Industry Expert
+                </span>
+                <h3 className="text-xl sm:text-2xl font-bold text-[#101E5A]" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>
+                  {jury.name}
+                </h3>
+                <p className="text-sm font-semibold text-[#1D358C]">
+                  {jury.designation} • {jury.organization}
+                </p>
+                {jury.expertise && (
+                  <p className="text-xs sm:text-sm text-[#1E336E] leading-relaxed">{jury.expertise}</p>
+                )}
+                {jury.linkedin && (
+                  <div className="pt-1.5">
+                    <a
+                      href={jury.linkedin}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-[#0A66C2] hover:bg-[#004182] text-white text-xs font-semibold transition-colors"
+                    >
+                      <Linkedin className="w-3.5 h-3.5" />
+                      <span>LinkedIn Profile</span>
+                    </a>
+                  </div>
+                )}
+              </div>
             </div>
           )}
         </div>

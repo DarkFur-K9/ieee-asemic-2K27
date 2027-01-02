@@ -7,11 +7,14 @@ import dharshiniPhoto from '../assets/aeronex/dharshini.png';
 import vethikaPhoto from '../assets/itophos/vethika.png';
 import techsparkLogo from '../assets/events/techspark.png';
 import bidsAndBitsLogo from '../assets/events/bids_and_bits.png';
+import febinElizabethPhoto from '../assets/bids_and_bits/febin_elizabeth.jpg';
+import muthurajaPhoto from '../assets/bids_and_bits/muthuraja_r.jpg';
 import novatrixLogo from '../assets/events/novatrix.png';
 import voltixLogo from '../assets/events/voltix.png';
 import slytherinLogo from '../assets/events/slytherin.png';
 import sdgAiLogo from '../assets/events/sdg_ai.png';
 import stratnovaLogo from '../assets/events/stratnova.png';
+import elanchezhiyanPhoto from '../assets/stratnova/elanchezhiyan.jpg';
 import pitchOnLogo from '../assets/events/pitch_on.jpg';
 import rindhyaPhoto from '../assets/techspark/rindhya.png';
 import sayuriPhoto from '../assets/techspark/sayuri.png';
@@ -612,6 +615,22 @@ export const eventsData = [
       "The jury's decision will be final."
     ],
     evaluationCriteria: [],
+    juryMembers: [
+      {
+        name: "Febin Elizabeth",
+        designation: "Director",
+        organization: "OliveIOT",
+        photo: febinElizabethPhoto,
+        linkedin: "https://www.linkedin.com/in/febin-elizabeth-bb29a365/"
+      },
+      {
+        name: "Muthuraja R",
+        designation: "Chief Technology Officer",
+        organization: "OliveIOT",
+        photo: muthurajaPhoto,
+        linkedin: "https://www.linkedin.com/in/muthuraja-r-a96031133/"
+      }
+    ],
     prizes: "Winner: Rs. 1,000 Cash Prize + Medals for Winner & Runner-up Teams",
     facultyCoordinatorId: "fac-2",
     studentCoordinatorId: "stu-3",
@@ -765,9 +784,11 @@ export const eventsData = [
     juryMembers: [
       {
         name: "Elanchezhiyan Ragavan",
-        designation: "Startup Consultant",
-        organization: "SocialZog",
-        expertise: "Startup Consulting, Digital Marketing, Business Strategy & Startup Problem-Solving"
+        designation: "Founder and CEO",
+        organization: "Socialzog",
+        expertise: "Startup Consulting, Digital Marketing, Business Strategy & Startup Problem-Solving",
+        photo: elanchezhiyanPhoto,
+        linkedin: "https://www.linkedin.com/in/elanchezhiyan/"
       }
     ],
     facultyCoordinatorId: "fac-2",

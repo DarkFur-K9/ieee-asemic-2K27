@@ -16,7 +16,8 @@ import {
   ExternalLink,
   Building2,
   UserCheck,
-  Award
+  Award,
+  Linkedin
 } from 'lucide-react';
 import asemicShortLogo from '../assets/asemic_short_logo.png';
 import bidsAndBitsLogo from '../assets/events/bids_and_bits.png';
@@ -570,21 +571,69 @@ export default function BidsAndBitsLanding({ event }) {
         </div>
       </section>
 
-      {/* 8. JURY — YET TO BE CONFIRMED */}
-      <section id="bb-jury" className="py-10 bg-[#FAF8FF] border-b border-[#C59B38]/40">
-        <div className="max-w-lg mx-auto px-4 sm:px-6 text-center">
-          <span className="text-[10px] font-bold tracking-[0.22em] uppercase text-[#9A6B13]">
-            Evaluation Panel
-          </span>
-          <h2 className="text-2xl font-bold text-[#111D5E] mt-0.5 mb-5" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>
-            Meet the Jury
-          </h2>
-          <div className="rounded-xl bg-gradient-to-br from-[#111D5E] to-[#5B21B6] border-2 border-[#DDAF32]/75 p-6 text-white flex flex-col items-center gap-2 shadow-md">
-            <UserCheck className="w-8 h-8 text-[#FFD76A]" />
-            <span className="text-lg font-bold tracking-wider uppercase text-[#FFD76A]">
-              Yet To Be Confirmed
+      {/* 8. JURY — CONFIRMED INDUSTRY PANEL */}
+      <section id="bb-jury" className="py-12 bg-[#FAF8FF] border-b border-[#C59B38]/40">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-8">
+            <span className="text-[10px] font-bold tracking-[0.22em] uppercase text-[#9A6B13]">
+              Evaluation Panel
             </span>
-            <p className="text-xs text-purple-100">Jury member details will be announced shortly.</p>
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#111D5E] mt-0.5" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>
+              Meet the Jury
+            </h2>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 items-stretch">
+            {event?.juryMembers?.map((jury) => (
+              <div
+                key={jury.name}
+                className="group relative overflow-hidden rounded-2xl bg-gradient-to-br from-[#111D5E] to-[#5B21B6] text-white border-2 border-[#DDAF32]/85 p-7 shadow-lg flex flex-col items-center text-center justify-between"
+              >
+                <div className="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-[#DDAF32] via-[#FFD76A] to-[#DDAF32]" />
+                <div className="flex flex-col items-center">
+                  <div className="w-28 h-28 rounded-full bg-white border-[3px] border-[#FFD76A] overflow-hidden shadow-md mb-4 flex items-center justify-center">
+                    {jury.photo ? (
+                      <img
+                        src={jury.photo}
+                        alt={jury.name}
+                        className="w-full h-full object-cover object-top"
+                      />
+                    ) : (
+                      <UserCheck className="w-10 h-10 text-[#5B21B6]" />
+                    )}
+                  </div>
+                  <span className="inline-block text-[10px] font-bold uppercase tracking-[0.2em] px-3 py-0.5 rounded-full bg-[#DDAF32] text-[#111D5E] mb-2">
+                    Industry Jury
+                  </span>
+                  <h3
+                    className="text-xl sm:text-2xl font-bold text-white tracking-tight"
+                    style={{ fontFamily: "'Space Grotesk', sans-serif" }}
+                  >
+                    {jury.name}
+                  </h3>
+                  <p className="text-sm font-semibold text-[#FFD76A] mt-1">
+                    {jury.designation}
+                  </p>
+                  <p className="text-xs sm:text-sm text-purple-100 mt-1">
+                    {jury.organization}
+                  </p>
+                </div>
+
+                {jury.linkedin && (
+                  <div className="mt-5 pt-4 border-t border-white/15 w-full flex justify-center">
+                    <a
+                      href={jury.linkedin}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-[#0A66C2] hover:bg-[#004182] text-white text-xs font-semibold transition-colors shadow-sm"
+                    >
+                      <Linkedin className="w-3.5 h-3.5" />
+                      <span>LinkedIn Profile</span>
+                    </a>
+                  </div>
+                )}
+              </div>
+            ))}
           </div>
         </div>
       </section>
